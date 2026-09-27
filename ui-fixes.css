@@ -276,6 +276,10 @@
 }
 
 @media (max-width: 850px) {
+    body {
+        min-width: 0;
+    }
+
     html {
         scroll-padding-top: 82px;
     }
@@ -404,11 +408,11 @@
     }
 
     .hero {
-        min-height: 1080px;
+        min-height: 980px;
     }
 
     .hero-art {
-        top: 720px;
+        top: 660px;
         right: -5%;
         width: min(62vw, 360px);
         height: min(62vw, 360px);
@@ -427,6 +431,8 @@
     }
 
     .contact-links .contact-link {
+        align-items: center;
+        min-height: 44px;
         font-size: .9rem;
         line-height: 1.35;
     }
@@ -448,6 +454,20 @@
 
     .service h3 {
         font-size: 2rem;
+    }
+}
+
+@media (max-width: 850px) and (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
     }
 }
 
