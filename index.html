@@ -3,71 +3,599 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="V.GRAPHIKS — laboratório visual para marcas fora do comum.">
     <title>V.GRAPHIKS — Visual Lab</title>
+    <meta name="description" content="V.GRAPHIKS — Estúdio criativo em Lisboa especializado em sistemas visuais, branding, web design e experiências digitais cinéticas.">
+    <meta name="keywords" content="design gráfico, branding, web design, Lisboa, Portugal, identidade visual, motion">
+    <meta property="og:title" content="V.GRAPHIKS — Digital Atelier &amp; Visual Lab">
+    <meta property="og:description" content="Sistemas visuais, branding e experiências digitais com movimento e precisão.">
+    <meta property="og:type" content="website">
     <link rel="icon" href="files/icon.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=4">
-    <link rel="stylesheet" href="mobile-fixes.css?v=4">
-    <link rel="stylesheet" href="ui-fixes.css?v=4">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
-    <div class="cursor-dot" aria-hidden="true"></div>
-    <div class="cursor-ring" aria-hidden="true"></div>  
-    <div class="grain" aria-hidden="true"></div>
 
-    <header class="site-header">
-        <a class="brand" href="#home" data-cursor="link"><span class="brand-mark" aria-label="V.GRAPHIKS"><span class="brand-v">V</span></span><span>GRAPHIKS</span></a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span>+</span></button>
-        <nav id="site-nav" class="site-nav" aria-label="Navegação principal">
-            <a href="#work" data-cursor="link"><span>01</span>Trabalhos</a>
-            <a href="#services" data-cursor="link"><span>02</span>Serviços</a>
-            <a href="#about" data-cursor="link"><span>03</span>Estúdio</a>
-            <a href="#contact" data-cursor="link"><span>04</span>Contacto</a>
-            <button id="language-toggle" class="language-toggle" type="button" aria-label="Mudar para inglês">PT / EN</button>
+    <!-- Top Scroll Progress -->
+    <div class="scroll-progress" aria-hidden="true">
+        <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Prism Ring Preloader -->
+    <div id="preloader" aria-hidden="true">
+        <div class="preloader-panels">
+            <span class="preloader-panel"></span>
+            <span class="preloader-panel"></span>
+            <span class="preloader-panel"></span>
+            <span class="preloader-panel"></span>
+            <span class="preloader-panel"></span>
+        </div>
+        <div class="preloader-laser"></div>
+        <div class="preloader-stage">
+            <div class="preloader-emblem">
+                <svg class="preloader-ring-svg" width="220" height="236" viewBox="0 0 220 236" fill="none">
+                    <defs>
+                        <linearGradient id="preRingGrad" x1="0" y1="0" x2="220" y2="236" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#00e5ff"/>
+                            <stop offset="50%" stop-color="#b8ff3b"/>
+                            <stop offset="100%" stop-color="#b967ff"/>
+                        </linearGradient>
+                    </defs>
+                    <rect class="preloader-ring-track" x="8" y="8" width="204" height="220" rx="30" stroke-width="2"/>
+                    <rect id="preloader-ring-fill" class="preloader-ring-fill" x="8" y="8" width="204" height="220" rx="30" pathLength="100" stroke="url(#preRingGrad)" stroke-width="3.5" stroke-linecap="round"/>
+                </svg>
+                <svg class="preloader-logo-img" viewBox="120 40 440 480" xmlns="http://www.w3.org/2000/svg" aria-label="V.GRAPHIKS">
+                    <defs>
+                        <linearGradient id="preVGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#00c2e0"/>
+                            <stop offset="50%" stop-color="#a8d96a"/>
+                            <stop offset="100%" stop-color="#f5c842"/>
+                        </linearGradient>
+                        <linearGradient id="preBorderGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#f5c842" stop-opacity="0.7"/>
+                            <stop offset="50%" stop-color="#00c2e0" stop-opacity="0.5"/>
+                            <stop offset="100%" stop-color="#f5c842" stop-opacity="0.7"/>
+                        </linearGradient>
+                        <linearGradient id="preGlowBg" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#071428"/>
+                            <stop offset="100%" stop-color="#0a1a30"/>
+                        </linearGradient>
+                        <clipPath id="preSq">
+                            <rect x="120" y="40" width="440" height="480" rx="64"/>
+                        </clipPath>
+                    </defs>
+                    <rect x="120" y="40" width="440" height="480" rx="64" fill="url(#preGlowBg)"/>
+                    <rect x="120" y="40" width="440" height="480" rx="64" fill="none" stroke="url(#preBorderGrad)" stroke-width="1.8"/>
+                    <g clip-path="url(#preSq)" opacity="0.045" stroke="#f5c842" stroke-width="0.8">
+                        <line x1="120" y1="110" x2="560" y2="110"/>
+                        <line x1="120" y1="180" x2="560" y2="180"/>
+                        <line x1="120" y1="250" x2="560" y2="250"/>
+                        <line x1="120" y1="320" x2="560" y2="320"/>
+                        <line x1="120" y1="390" x2="560" y2="390"/>
+                        <line x1="120" y1="460" x2="560" y2="460"/>
+                        <line x1="190" y1="40" x2="190" y2="520"/>
+                        <line x1="260" y1="40" x2="260" y2="520"/>
+                        <line x1="340" y1="40" x2="340" y2="520"/>
+                        <line x1="420" y1="40" x2="420" y2="520"/>
+                        <line x1="490" y1="40" x2="490" y2="520"/>
+                    </g>
+                    <g transform="translate(0, 40)" clip-path="url(#preSq)">
+                        <polygon points="143,100 200,100 340,380 278,380" fill="url(#preVGrad)"/>
+                        <polygon points="537,100 480,100 340,380 402,380" fill="url(#preVGrad)"/>
+                        <polyline points="158,104 340,362 522,104" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.09"/>
+                    </g>
+                </svg>
+            </div>
+            <div class="preloader-meta">
+                <span class="preloader-mark">V.GRAPHIKS</span>
+                <span class="preloader-percent" id="preloader-percent">00%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Adaptive Cursor -->
+    <div id="cursor" class="custom-cursor" aria-hidden="true"></div>
+    <div id="cursor-follower" class="cursor-follower" aria-hidden="true">
+        <span class="cursor-label"></span>
+    </div>
+
+    <!-- Floating Glass Pill Navbar -->
+    <header id="navbar" class="navbar-wrap">
+        <nav class="nav-pill" aria-label="Navegação principal">
+            <a href="#home" class="brand-logo" aria-label="V.GRAPHIKS Início">
+                <svg class="brand-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M3 4L12 20L21 4H16.6L12 12.6L7.4 4H3Z" fill="url(#navLogoGrad)"/>
+                    <defs>
+                        <linearGradient id="navLogoGrad" x1="3" y1="4" x2="21" y2="20" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#00e5ff"/>
+                            <stop offset="55%" stop-color="#b8ff3b"/>
+                            <stop offset="100%" stop-color="#ff4d29"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>V.GRAPHIKS</span>
+            </a>
+
+            <div class="nav-links" id="nav-links">
+                <span class="nav-hover-pill" aria-hidden="true"></span>
+                <a href="#projects">Trabalhos</a>
+                <a href="#services">Serviços</a>
+                <a href="#about">Manifesto</a>
+                <a href="#contact">Contacto</a>
+            </div>
+
+            <div class="nav-actions">
+                <button id="language-toggle" class="language-toggle" type="button" aria-label="Mudar para inglês">PT / EN</button>
+                <button class="hamburger" id="hamburger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
         </nav>
     </header>
 
-    <main>
-        <section id="home" class="hero section-shell">
-            <div class="hero-grid" aria-hidden="true"></div>
-            <div class="hero-orbit orbit-one" aria-hidden="true"></div><div class="hero-orbit orbit-two" aria-hidden="true"></div>
-            <div class="hero-copy reveal">
-                <p class="kicker"><span class="pulse"></span> Laboratório visual independente</p>
-                <h1>Ideias que<br><em>não ficam</em><br>quietas<span>.</span></h1>
-                <p class="hero-description">Criamos identidades, experiências e imagens para marcas que preferem abrir o próprio caminho.</p>
-                <a class="magnetic-button" href="#work" data-cursor="link"><span>Explorar trabalho</span><b>↘</b></a>
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+        <div class="mobile-menu-links">
+            <a href="#projects"><span>01</span>Trabalhos</a>
+            <a href="#services"><span>02</span>Serviços</a>
+            <a href="#about"><span>03</span>Manifesto</a>
+            <a href="#contact"><span>04</span>Contacto</a>
+            <button id="mobile-language-toggle" class="mobile-lang-btn" type="button" aria-label="Mudar para inglês">PT / EN</button>
+        </div>
+    </div>
+
+    <main id="app">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <div class="status-pill" data-hero-reveal>
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span class="status-text">Lisboa, PT · Disponível para projetos</span>
+                    </div>
+
+                    <h1 class="hero-title" data-hero-title>
+                        Sistemas<br>
+                        <span class="text-gradient">Visuais</span><br>
+                        Em Movimento<span class="accent-dot">.</span>
+                    </h1>
+
+                    <p class="hero-lead" data-hero-reveal>
+                        Construímos identidades, interfaces e experiências digitais onde a precisão geométrica encontra o ritmo cinético.
+                    </p>
+
+                    <div class="hero-cta-row" data-hero-reveal>
+                        <a href="#projects" class="btn-primary magnetic">
+                            <span>Explorar Portfólio</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                            <div class="btn-liquid" aria-hidden="true"></div>
+                        </a>
+                        <a href="#contact" class="btn-ghost magnetic">
+                            <span>Iniciar Projeto</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-stage" data-hero-reveal>
+                    <div class="hero-gyro" id="hero-tilt-card">
+                        <div class="gyro-halo" aria-hidden="true"></div>
+                        <div class="gyro-diamond" aria-hidden="true"></div>
+                        <div class="gyro-ring gyro-cyan" aria-hidden="true">
+                            <span class="gyro-node node-cyan"></span>
+                        </div>
+                        <div class="gyro-ring gyro-volt" aria-hidden="true">
+                            <span class="gyro-node node-ember"></span>
+                        </div>
+                        <img src="files/logo.svg" alt="Emblema V.GRAPHIKS" class="gyro-logo">
+                        <span class="gyro-tag tag-top">✦ LISBON LAB</span>
+                        <span class="gyro-tag tag-bottom" id="hero-coords">X: 000 · Y: 000</span>
+                    </div>
+                </div>
             </div>
-            <div class="hero-art reveal" aria-label="Composição abstrata da V.GRAPHIKS">
-                <div class="art-ring"></div><img class="art-core art-logo" src="files/logo.svg" alt="Logo V.GRAPHIKS" /><div class="art-label label-top">FORM<br>FOLLOWS<br>FEELING</div><div class="art-label label-bottom">V.GRAPHIKS / 001</div>
+
+            <!-- Kinetic Discipline Ticker -->
+            <div class="hero-ticker" aria-hidden="true">
+                <div class="ticker-track">
+                    <div class="ticker-group">
+                        <span>BRANDING ✦ WEB DESIGN ✦ MOTION ✦ IDENTIDADE ✦ DIREÇÃO CRIATIVA ✦ </span>
+                        <span>BRANDING ✦ WEB DESIGN ✦ MOTION ✦ IDENTIDADE ✦ DIREÇÃO CRIATIVA ✦ </span>
+                    </div>
+                    <div class="ticker-group">
+                        <span>BRANDING ✦ WEB DESIGN ✦ MOTION ✦ IDENTIDADE ✦ DIREÇÃO CRIATIVA ✦ </span>
+                        <span>BRANDING ✦ WEB DESIGN ✦ MOTION ✦ IDENTIDADE ✦ DIREÇÃO CRIATIVA ✦ </span>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <section id="work" class="work section-shell section-pad">
-            <div class="section-top reveal"><span class="eyebrow">01 / Trabalho selecionado</span><p>Uma seleção de sistemas visuais, interfaces e mundos que construímos.</p></div>
-            <div class="work-list">
-                <article class="work-card reveal" data-cursor="view"><div class="work-image"><img src="files/e-commerce.png" alt="Projeto de identidade Bauhaus"><span class="image-index">01</span></div><div class="work-info"><div><span class="tag">Branding / 2024</span><h2>Identidade<br><i>Bauhaus</i></h2></div><span class="arrow">↗</span></div></article>
-                <article class="work-card work-offset reveal" data-cursor="view"><div class="work-image"><img src="files/mobile-app.png" alt="Projeto de interface mobile"><span class="image-index">02</span></div><div class="work-info"><div><span class="tag">Digital / 2024</span><h2>The <i>Furnish</i></h2></div><span class="arrow">↗</span></div></article>
-                <article class="work-card reveal" data-cursor="view"><div class="work-image"><img src="files/saas-dashboard.png" alt="Projeto de dashboard"><span class="image-index">03</span></div><div class="work-info"><div><span class="tag">Product / 2023</span><h2>SaaS<br><i>Dashboard</i></h2></div><span class="arrow">↗</span></div></article>
-                <article class="work-card work-offset reveal" data-cursor="view"><div class="work-image"><img src="files/logo.png" alt="Projeto de branding Surfari"><span class="image-index">04</span></div><div class="work-info"><div><span class="tag">Identity / 2024</span><h2><i>Surfari</i></h2></div><span class="arrow">↗</span></div></article>
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-space">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <div>
+                        <span class="eyebrow">01 / PORTFÓLIO</span>
+                        <h2>Trabalhos<br>Selecionados</h2>
+                    </div>
+
+                    <div class="filter-bar" role="tablist" aria-label="Filtrar projetos">
+                        <button class="filter-btn active" type="button" data-filter="all">Todos</button>
+                        <button class="filter-btn" type="button" data-filter="branding">Branding</button>
+                        <button class="filter-btn" type="button" data-filter="digital">Digital</button>
+                        <button class="filter-btn" type="button" data-filter="illustration">Ilustração</button>
+                    </div>
+                </div>
+
+                <div class="bento-grid">
+                    <article class="bento-card is-wide" data-reveal data-category="branding" data-project-index="0" data-cursor-text="VER" tabindex="0" role="button" aria-label="Ver projeto Identidade Bauhaus">
+                        <div class="card-spotlight" aria-hidden="true"></div>
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="bento-media">
+                            <img src="files/project1.png" alt="Bauhaus Design Project" loading="lazy">
+                            <span class="bento-index">01</span>
+                        </div>
+                        <div class="bento-info">
+                            <div class="bento-meta">
+                                <div class="bento-tags">
+                                    <span>Branding</span>
+                                    <span>Design Gráfico</span>
+                                </div>
+                                <span class="bento-year">2024</span>
+                            </div>
+                            <h3>Identidade Bauhaus</h3>
+                            <p>Uma identidade visual inspirada no movimento Bauhaus, com formas geométricas primárias e tipografia bold.</p>
+                        </div>
+                    </article>
+
+                    <article class="bento-card" data-reveal data-category="illustration" data-project-index="1" data-cursor-text="VER" tabindex="0" role="button" aria-label="Ver projeto Linhas Orgânicas">
+                        <div class="card-spotlight" aria-hidden="true"></div>
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="bento-media">
+                            <img src="files/project2.png" alt="Abstract Line Art Project" loading="lazy">
+                            <span class="bento-index">02</span>
+                        </div>
+                        <div class="bento-info">
+                            <div class="bento-meta">
+                                <div class="bento-tags">
+                                    <span>Ilustração</span>
+                                    <span>Arte</span>
+                                </div>
+                                <span class="bento-year">2023</span>
+                            </div>
+                            <h3>Linhas Orgânicas</h3>
+                            <p>Ilustração abstrata com linhas fluidas e paleta terrosa.</p>
+                        </div>
+                    </article>
+
+                    <article class="bento-card" data-reveal data-category="branding" data-project-index="2" data-cursor-text="VER" tabindex="0" role="button" aria-label="Ver projeto Surfari">
+                        <div class="card-spotlight" aria-hidden="true"></div>
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="bento-media">
+                            <img src="files/surf1.png" alt="Surfari Surf School Branding" loading="lazy">
+                            <span class="bento-index">03</span>
+                        </div>
+                        <div class="bento-info">
+                            <div class="bento-meta">
+                                <div class="bento-tags">
+                                    <span>Branding</span>
+                                    <span>Print</span>
+                                </div>
+                                <span class="bento-year">2024</span>
+                            </div>
+                            <h3>Surfari</h3>
+                            <p>Branding completo para escola de surf — flyers, preçários e identidade visual.</p>
+                        </div>
+                    </article>
+
+                    <article class="bento-card is-wide" data-reveal data-category="digital" data-project-index="3" data-cursor-text="VER" tabindex="0" role="button" aria-label="Ver projeto The Furnish">
+                        <div class="card-spotlight" aria-hidden="true"></div>
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="bento-media">
+                            <img src="files/app.png" alt="The Furnish App Design" loading="lazy">
+                            <span class="bento-index">04</span>
+                        </div>
+                        <div class="bento-info">
+                            <div class="bento-meta">
+                                <div class="bento-tags">
+                                    <span>UI/UX</span>
+                                    <span>App Design</span>
+                                </div>
+                                <span class="bento-year">2024</span>
+                            </div>
+                            <h3>The Furnish</h3>
+                            <p>Design de interface para e-commerce de mobiliário com experiência de compra intuitiva.</p>
+                        </div>
+                    </article>
+
+                    <article class="bento-card is-wide" data-reveal data-category="digital" data-project-index="4" data-cursor-text="VER" tabindex="0" role="button" aria-label="Ver projeto Furniture Store">
+                        <div class="card-spotlight" aria-hidden="true"></div>
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="bento-media">
+                            <img src="files/f1.png" alt="Furniture Store E-commerce" loading="lazy">
+                            <span class="bento-index">05</span>
+                        </div>
+                        <div class="bento-info">
+                            <div class="bento-meta">
+                                <div class="bento-tags">
+                                    <span>Web Design</span>
+                                    <span>E-commerce</span>
+                                </div>
+                                <span class="bento-year">2023</span>
+                            </div>
+                            <h3>Furniture Store</h3>
+                            <p>Web design para loja online de mobiliário com catálogo interativo.</p>
+                        </div>
+                    </article>
+
+                    <article class="bento-card" data-reveal data-category="branding" data-project-index="5" data-cursor-text="VER" tabindex="0" role="button" aria-label="Ver projeto Surfari — Logotipos">
+                        <div class="card-spotlight" aria-hidden="true"></div>
+                        <div class="card-glare" aria-hidden="true"></div>
+                        <div class="bento-media">
+                            <img src="files/surf2.png" alt="Surfari Logo Concepts" loading="lazy">
+                            <span class="bento-index">06</span>
+                        </div>
+                        <div class="bento-info">
+                            <div class="bento-meta">
+                                <div class="bento-tags">
+                                    <span>Logo Design</span>
+                                    <span>Branding</span>
+                                </div>
+                                <span class="bento-year">2024</span>
+                            </div>
+                            <h3>Surfari — Logotipos</h3>
+                            <p>Conceitos de logotipos para a marca Surfari, explorando formas marinhas.</p>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
 
-        <section id="services" class="services section-shell section-pad">
-            <div class="section-top reveal"><span class="eyebrow">02 / Competências</span><p>Do primeiro rabisco ao último pixel, damos forma ao que ainda não existe.</p></div>
-            <div class="service-layout"><div class="service-heading reveal"><h2>O que<br><i>movemos</i></h2><span class="big-arrow">↘</span></div><div class="service-list">
-                <article class="service reveal"><span class="service-no">01</span><div><h3>Brand worlds</h3><p>Identidades com personalidade, sistemas que resistem ao tempo e marcas impossíveis de ignorar.</p></div><span class="service-icon">↗</span></article>
-                <article class="service reveal"><span class="service-no">02</span><div><h3>Digital experiences</h3><p>Websites e produtos digitais onde cada interação tem um motivo para existir.</p></div><span class="service-icon">↗</span></article>
-                <article class="service reveal"><span class="service-no">03</span><div><h3>Visual stories</h3><p>Campanhas, imagens e conteúdos que transformam atenção em ligação.</p></div><span class="service-icon">↗</span></article>
-            </div></div>
+        <!-- Services Section (Sticky Stage Split) -->
+        <section id="services" class="services section-space">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <div>
+                        <span class="eyebrow">02 / COMPETÊNCIAS</span>
+                        <h2>O Que<br>Construímos</h2>
+                    </div>
+                    <p class="section-subcopy">Passe ou clique em cada disciplina para explorar o foco visual do estúdio.</p>
+                </div>
+
+                <div class="services-split">
+                    <div class="services-stage-col" data-reveal>
+                        <div class="services-stage">
+                            <div class="stage-frame">
+                                <img id="service-stage-img" src="files/project1.png" alt="Pré-visualização do serviço">
+                            </div>
+                            <div class="stage-caption">
+                                <span id="service-stage-num" class="mono-tag">01 / 04</span>
+                                <span id="service-stage-title">Branding &amp; Identidade</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="services-list-col">
+                        <article class="service-card active" data-reveal data-service-index="0" data-service-img="files/project1.png" tabindex="0">
+                            <div class="service-card-top">
+                                <span class="service-num">01</span>
+                                <h3>Branding &amp; Identidade</h3>
+                                <span class="service-arrow" aria-hidden="true">↗</span>
+                            </div>
+                            <p class="service-desc">Sistemas visuais completos — do símbolo à linguagem tipográfica — desenhados para marcas impossíveis de ignorar.</p>
+                            <div class="service-chips">
+                                <span>Logotipia</span>
+                                <span>Brand Guidelines</span>
+                                <span>Direção de Arte</span>
+                            </div>
+                        </article>
+
+                        <article class="service-card" data-reveal data-service-index="1" data-service-img="files/app.png" tabindex="0">
+                            <div class="service-card-top">
+                                <span class="service-num">02</span>
+                                <h3>Web Design</h3>
+                                <span class="service-arrow" aria-hidden="true">↗</span>
+                            </div>
+                            <p class="service-desc">Websites e interfaces interativas onde performance, micro-animações e clareza trabalham em conjunto.</p>
+                            <div class="service-chips">
+                                <span>UI / UX</span>
+                                <span>Web Interativa</span>
+                                <span>Design Systems</span>
+                            </div>
+                        </article>
+
+                        <article class="service-card" data-reveal data-service-index="2" data-service-img="files/surf1.png" tabindex="0">
+                            <div class="service-card-top">
+                                <span class="service-num">03</span>
+                                <h3>Social Media</h3>
+                                <span class="service-arrow" aria-hidden="true">↗</span>
+                            </div>
+                            <p class="service-desc">Narrativas visuais consistentes para canais digitais que transformam atenção em reconhecimento de marca.</p>
+                            <div class="service-chips">
+                                <span>Campanhas</span>
+                                <span>Motion Social</span>
+                                <span>Direção Visual</span>
+                            </div>
+                        </article>
+
+                        <article class="service-card" data-reveal data-service-index="3" data-service-img="files/project2.png" tabindex="0">
+                            <div class="service-card-top">
+                                <span class="service-num">04</span>
+                                <h3>Design Gráfico</h3>
+                                <span class="service-arrow" aria-hidden="true">↗</span>
+                            </div>
+                            <p class="service-desc">Peças impressas, packaging, cartazes e ilustração com rigor editorial e acabamento memorável.</p>
+                            <div class="service-chips">
+                                <span>Editorial</span>
+                                <span>Packaging</span>
+                                <span>Ilustração</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <section id="about" class="manifesto section-pad"><div class="section-shell"><div class="section-top reveal"><span class="eyebrow">03 / Notas do estúdio</span><p>Não seguimos tendências. Procuramos tensão, ritmo e clareza.</p></div><div class="manifesto-copy reveal"><p>Design não é decoração.<br><strong>É direção.</strong></p><div class="manifesto-side"><p>Somos um estúdio independente que transforma estratégia em sinais visuais com energia própria. Trabalhamos entre a precisão e o acidente, entre a função e o desejo.</p><div class="stats"><span><b>32</b><small>projetos</small></span><span><b>11</b><small>parcerias</small></span><span><b>04</b><small>anos a criar</small></span></div></div></div></div></section>
+        <!-- About / Manifesto Section (Warm Stone Light Break) -->
+        <section id="about" class="about section-space">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <div>
+                        <span class="eyebrow">03 / MANIFESTO</span>
+                        <h2>Onde a Forma<br>Ganha Ritmo</h2>
+                    </div>
+                </div>
 
-        <section id="contact" class="contact section-pad section-shell"><div class="contact-inner reveal"><span class="eyebrow">04 / Começar uma conversa</span><div class="contact-status"><span class="status-light"></span> Lisboa / PT <span class="status-time">00:00:00</span></div><h2>Vamos fazer<br><i>barulho.</i></h2><div class="contact-links"><a class="contact-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=zecastar69@gmail.com" target="_blank" rel="noreferrer" data-cursor="link">Abrir mensagem no Gmail <b>↗</b></a></div><div class="contact-foot"><span>V.GRAPHIKS © 2026</span><div><a href="https://instagram.com/v.graphiks" target="_blank" rel="noreferrer">Instagram</a></div></div></div></section>
+                <p id="manifesto-text" class="manifesto-text">
+                    A V.GRAPHIKS é um atelier digital independente. Não desenhamos apenas superfícies — criamos sistemas visuais vivos que combinam geometria precisa, contraste audaz e movimento intencional.
+                </p>
+
+                <div class="stats-grid" data-reveal>
+                    <div class="stat-card">
+                        <div class="stat-value"><span class="stat-number" data-count="50">0</span><span class="stat-suffix">+</span></div>
+                        <span class="stat-label">Projetos Entregues</span>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value"><span class="stat-number" data-count="30">0</span><span class="stat-suffix">+</span></div>
+                        <span class="stat-label">Clientes Satisfeitos</span>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value"><span class="stat-number" data-count="4">0</span></div>
+                        <span class="stat-label">Anos de Experiência</span>
+                    </div>
+                </div>
+
+                <div class="process-strip" data-reveal>
+                    <div class="process-step">
+                        <span class="process-num">01</span>
+                        <h4>Descoberta</h4>
+                        <p>Mapeamos posicionamento, audiência e território visual antes do primeiro traço.</p>
+                    </div>
+                    <div class="process-step">
+                        <span class="process-num">02</span>
+                        <h4>Direção</h4>
+                        <p>Definimos grelha, tipografia, cor e comportamento cinético como um sistema único.</p>
+                    </div>
+                    <div class="process-step">
+                        <span class="process-num">03</span>
+                        <h4>Execução</h4>
+                        <p>Entregamos identidades e produtos digitais refinados ao último pixel.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section (Obsidian + Aurora Orbs) -->
+        <section id="contact" class="contact section-space">
+            <div class="aurora-orb orb-cyan" aria-hidden="true"></div>
+            <div class="aurora-orb orb-ember" aria-hidden="true"></div>
+
+            <div class="container contact-inner">
+                <div class="contact-header" data-reveal>
+                    <div class="contact-heading-group">
+                        <span class="eyebrow">04 / CONTACTO</span>
+                        <h2 class="contact-title">
+                            Vamos Criar<br>Algo <span class="text-gradient">Único.</span>
+                        </h2>
+                    </div>
+
+                    <div class="clock-box">
+                        <div class="clock-label-row">
+                            <span class="clock-live-dot" aria-hidden="true"></span>
+                            <span class="clock-label">LISBOA // HORA LOCAL</span>
+                        </div>
+                        <div id="clock" class="clock-display" aria-label="Hora local de Lisboa">
+                            <div class="clock-unit unit-h">
+                                <span id="clock-h" class="clock-digits">00</span>
+                                <small>HRS</small>
+                            </div>
+                            <span class="clock-sep" aria-hidden="true">:</span>
+                            <div class="clock-unit unit-m">
+                                <span id="clock-m" class="clock-digits">00</span>
+                                <small>MIN</small>
+                            </div>
+                            <span class="clock-sep" aria-hidden="true">:</span>
+                            <div class="clock-unit unit-s">
+                                <span id="clock-s" class="clock-digits">00</span>
+                                <small>SEC</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-grid" data-reveal>
+                    <div class="contact-info">
+                        <p class="contact-desc">Pronto para dar uma nova presença visual à sua marca? Fale connosco diretamente por email ou Instagram.</p>
+                        <button id="copy-email-btn" class="copy-email-btn" type="button" data-email="v.graphikscorp@gmail.com">
+                            <span class="copy-email-address">v.graphikscorp@gmail.com</span>
+                            <span class="copy-email-badge">Copiar</span>
+                        </button>
+                    </div>
+
+                    <div class="contact-actions">
+                        <a id="email-btn" class="action-btn primary magnetic" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=v.graphikscorp@gmail.com" target="_blank" rel="noreferrer">
+                            <span>ENVIAR EMAIL</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                            <div class="btn-liquid" aria-hidden="true"></div>
+                        </a>
+                        <a id="instagram-btn" class="action-btn secondary magnetic" href="https://instagram.com/v.graphiks" target="_blank" rel="noreferrer">
+                            <span>INSTAGRAM</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                            <div class="btn-liquid" aria-hidden="true"></div>
+                        </a>
+                    </div>
+                </div>
+
+                <footer class="footer-bottom">
+                    <div class="footer-links">
+                        <a href="https://instagram.com/v.graphiks" target="_blank" rel="noreferrer">Instagram</a>
+                        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=v.graphikscorp@gmail.com" target="_blank" rel="noreferrer">Gmail</a>
+                    </div>
+                    <p class="credits">© 2026 V.GRAPHIKS — Todos os direitos reservados</p>
+                    <button id="back-to-top" class="back-to-top magnetic" type="button" aria-label="Voltar ao topo">
+                        <span>Topo ↑</span>
+                    </button>
+                </footer>
+            </div>
+        </section>
     </main>
+
+    <!-- Project Lightbox Modal -->
+    <div id="project-modal" class="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="project-modal-backdrop"></div>
+        <div class="project-modal-dialog">
+            <button id="modal-close" class="modal-close" type="button" aria-label="Fechar projeto">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M18 6L6 18M6 6l12 12"/>
+                </svg>
+            </button>
+            <div class="modal-media">
+                <img id="modal-img" src="" alt="">
+            </div>
+            <div class="modal-body">
+                <div class="modal-meta">
+                    <div id="modal-tags" class="bento-tags"></div>
+                    <span id="modal-year" class="modal-year"></span>
+                </div>
+                <h3 id="modal-title"></h3>
+                <p id="modal-desc"></p>
+                <div class="modal-nav">
+                    <button id="modal-prev" class="modal-nav-btn" type="button">← Anterior</button>
+                    <button id="modal-next" class="modal-nav-btn" type="button">Seguinte →</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>
