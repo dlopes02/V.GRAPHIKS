@@ -21,7 +21,8 @@
     --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
     --font-mono: "JetBrains Mono", monospace;
     --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
-    --container: min(1320px, calc(100% - 48px));
+    --gutter: clamp(16px, 2.5vw, 44px);
+    --container: calc(100% - (var(--gutter) * 2));
 }
 
 *,
@@ -396,13 +397,13 @@ body.cursor-text .cursor-label {
     z-index: 1000;
     display: flex;
     justify-content: center;
-    padding: 0 20px;
+    padding: 0 var(--gutter);
     pointer-events: none;
 }
 
 .nav-pill {
     pointer-events: auto;
-    width: min(1160px, 100%);
+    width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -700,7 +701,7 @@ body.cursor-text .cursor-label {
 }
 
 .hero-lead {
-    max-width: 48ch;
+    max-width: 58ch;
     font-size: clamp(1rem, 1.35vw, 1.15rem);
     color: var(--muted);
     margin-bottom: 2.2rem;
@@ -1389,7 +1390,7 @@ body.cursor-text .cursor-label {
     font-weight: 700;
     line-height: 1.14;
     letter-spacing: -0.03em;
-    max-width: 28ch;
+    max-width: 100%;
     margin-bottom: 4rem;
 }
 
@@ -1674,7 +1675,7 @@ body.cursor-text .cursor-label {
 }
 
 .contact-desc {
-    max-width: 44ch;
+    max-width: 54ch;
     color: var(--muted);
     font-size: 1.05rem;
     margin-bottom: 1.8rem;
@@ -2047,7 +2048,8 @@ body.cursor-text .cursor-label {
 
 @media (max-width: 640px) {
     :root {
-        --container: calc(100% - 32px);
+        --gutter: 16px;
+        --container: calc(100% - (var(--gutter) * 2));
     }
 
     .hero {
