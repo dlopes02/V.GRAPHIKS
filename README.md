@@ -1,89 +1,53 @@
-# V.GRAPHIKS | Creative Designs
+# V.GRAPHIKS | Design Que Fala
 
-Site institucional da V.GRAPHIKS, criado para apresentar serviços criativos, projetos recentes e facilitar o contacto com potenciais clientes.
+**V.GRAPHIKS** is a premium graphic design studio portfolio built with a focus on high-end aesthetics, smooth interactions, and a "Bauhaus-inspired" design language.
 
-## Visão Geral
+SITE - " https://v-graphiks.vercel.app/ "
 
-Este site é um portfólio responsivo para um estúdio criativo, inspirado numa direção editorial com tipografia forte, formas geométricas e cores primárias.
+## 🚀 Overview
+This project showcases a modern, responsive design portfolio for a graphic design studio based in Lisboa, Portugal. It features advanced animations, a custom interaction system, and a clean, geometric visual identity.
 
-Permite:
-- Apresentar a marca V.GRAPHIKS
-- Mostrar os principais serviços do estúdio
-- Exibir projetos recentes
-- Apresentar informações sobre a empresa
-- Disponibilizar contactos diretos por email, telefone e WhatsApp
+## 🛠️ Technologies Used
+- **Frontend Core**: HTML5, Vanilla JavaScript (ES6+)
+- **Styling**: CSS3 (Vanilla CSS with Custom Properties)
+- **Animations**: [GSAP (GreenSock Animation Platform)](https://greensock.com/gsap/) for high-performance scroll and entrance animations.
+- **Smooth Scrolling**: [Lenis](https://github.com/studio-freight/lenis) for a premium, cinematic scrolling experience.
+- **Build Tool**: [Vite](https://vitejs.dev/) for ultra-fast development and optimized production builds.
+- **Fonts**: Google Fonts (Syne & Inter).
 
-## Tecnologias
+## ✨ Key Features
+- **Custom Cursor System**: A smart cursor that reacts to interactive elements (magnetic effect, scaling, and blending modes).
+- **Preloader Animation**: A brand-focused entrance with progress tracking.
+- **Dynamic Reveal Animations**: Character-by-character text splitting and scroll-triggered content reveals.
+- **Interactive Services Section**: Floating image reveal effect that follows the cursor on service hover.
+- **Responsive Design**: Fully optimized for mobile, tablet, and desktop views.
+- **Real-time Clock**: A digital clock synchronized with the user's local time.
+- **Stat Counters**: Animated counting logic for studio metrics.
 
-- **HTML5**: estrutura das secções do site
-- **CSS3**: estilos, layout responsivo, composição geométrica e marquee animado
-- **JavaScript**: menu mobile e navegação entre secções
+## 📦 Installation & Setup
 
-## Estrutura do Projeto
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/diogoduarte2000/V.GRAPHIKS.git
+   ```
 
-```bash
-V.GRAPHIKS/
-|-- files/
-|   |-- e-commerce.png
-|   |-- icon.png
-|   |-- logo.png
-|   |-- mobile-app.png
-|   |-- saas-dashboard.png
-|   `-- logo.svg
-|-- index.html
-|-- style.css
-|-- script.js
-`-- README.md
-```
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
-## Como Abrir
+3. **Run in development mode**:
+   ```bash
+   npm run dev
+   ```
 
-Como o projeto é um site estático, não é necessário instalar dependências.
+4. **Build for production**:
+   ```bash
+   npm run build
+   ```
 
-Para visualizar:
+## 🎨 Design Philosophy
+Inspired by the **Bauhaus** movement, the site uses a primary color palette (Blue, Red, Yellow) against a cream background (`#fcfaf1`). The layout prioritizes geometric precision and the intersection of "Form and Function".
 
-1. Abrir diretamente através do link `nashi34.github.io/V.GRAPHIKS/`
-2. Abrir a pasta do projeto
-3. Abrir o ficheiro `index.html` no navegador
-
-Tambem pode ser usado o Live Server do Visual Studio Code para uma experiencia mais pratica durante o desenvolvimento.
-
-## Funcionalidades
-
-### Navegação
-- Navegação no topo
-- Links com scroll suave para as secções
-- Menu hambúrguer em dispositivos móveis
-
-### Página Inicial
-- Apresentação principal com composição tipográfica e formas geométricas
-- Faixa de chamada com animação horizontal
-
-### Serviços
-- Branding & Identidade
-- Web Design
-- Social Media
-- Design Gráfico
-
-### Portfólio
-- Identidade Bauhaus
-- Linhas Orgânicas
-- Surfari
-- The Furnish
-- Furniture Store
-- Surfari — Logotipos
-
-### Sobre
-- Descrição da V.GRAPHIKS
-- Estatísticas de projetos, clientes e experiência
-
-### Contacto
-- Email, telefone, WhatsApp, Instagram e Behance
-
-## Estado do Projeto
-
-Este projeto foi desenvolvido como um site estático para a V.GRAPHIKS e pode continuar a ser atualizado com novos projetos, imagens e links reais para redes sociais.
-
-## Links
-
-- [LinkedIn](https://www.linkedin.com/in/david-lopes-774a16228/)
+---
+© 2026 v.graphiks — Todos os direitos reservados.
