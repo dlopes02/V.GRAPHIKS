@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V.GRAPHIKS — Design Gráfico, Branding &amp; Consultoria de IA em Lisboa</title>
+    <meta name="description" content="V.GRAPHIKS é um estúdio independente de design gráfico e consultoria de Inteligência Artificial em Lisboa: branding, logótipos, web design, virtual staging imobiliário com IA, formação de equipas e workflows automatizados.">
+    <meta name="keywords" content="V.GRAPHIKS, designer gráfico Lisboa, branding Portugal, logo design, web design Lisboa, consultoria de IA, virtual staging IA imobiliárias, workflows IA empresas">
+    <meta property="og:title" content="V.GRAPHIKS — Design Gráfico, Branding &amp; Consultoria de IA">
+    <meta property="og:description" content="Estúdio independente em Lisboa: identidade visual, websites, edição de imagem com IA para imobiliárias e automação de workflows.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="public/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cobalt Curtain Preloader -->
+    <div id="preloader" class="preloader" aria-hidden="true">
+        <div class="preloader-content">
+            <div class="preloader-top">
+                <span>V.GRAPHIKS</span>
+            </div>
+            <div class="preloader-number" id="preloader-count">00</div>
+            <div class="preloader-track"><span id="preloader-bar-fill"></span></div>
+        </div>
+    </div>
+
+    <!-- Floating Hover Preview (Index Mode & Services) -->
+    <div id="float-preview" class="float-preview" aria-hidden="true">
+        <img id="float-preview-img" src="public/images/project1.png" alt="">
+    </div>
+
+    <!-- Scroll Progress Line -->
+    <div class="scroll-progress" aria-hidden="true">
+        <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Unified Top Navigation Bar (Brand + Central Pill Dock + Clock/Lang) -->
+    <header class="corner-bar" id="navbar">
+        <a href="#top" class="corner-brand" aria-label="V.GRAPHIKS — Início">
+            <svg class="brand-v-svg" width="28" height="24" viewBox="0 0 36 30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Right upper facet (Vivid Lime) -->
+                <path d="M24.9 3H32.6C33.7 3 34.4 4.1 33.9 5.1L29.1 14.5H19.4L24.9 3Z" fill="#7FB800"/>
+                <!-- Right lower facet (Carbon) -->
+                <path d="M19.4 14.5H29.1L22.9 26.7C22.4 27.5 21.6 28 20.6 28H15.4L19.4 14.5Z" fill="#101216"/>
+                <!-- Left full stroke (Cobalt) -->
+                <path d="M2.1 5.1C1.6 4.1 2.3 3 3.4 3H10.8C11.6 3 12.3 3.5 12.7 4.2L22.9 26.7C22.5 27.5 21.7 28 20.8 28H15.2C14.3 28 13.5 27.5 13.1 26.7L2.1 5.1Z" fill="#153CE8"/>
+            </svg>
+            <span class="brand-text">V.GRAPHIKS</span>
+        </a>
+
+        <nav class="floating-dock" id="floating-dock" aria-label="Navegação principal">
+            <div class="dock-links" id="dock-links">
+                <span class="dock-active-pill" id="dock-active-pill" aria-hidden="true"></span>
+                <a href="#top" class="dock-link is-active" data-section="top" data-i18n="dockHome">Início</a>
+                <a href="#projects" class="dock-link" data-section="projects" data-i18n="navProjects">Trabalhos</a>
+                <a href="#services" class="dock-link" data-section="services" data-i18n="navServices">Serviços</a>
+                <a href="#about" class="dock-link" data-section="about" data-i18n="navAbout">Sobre</a>
+                <a href="#faq" class="dock-link" data-section="faq" data-i18n="navFaq">FAQ</a>
+            </div>
+            <a href="#contact" class="dock-cta magnetic">
+                <span class="roll-text" data-i18n="navCta">Iniciar projeto</span>
+                <span class="dock-cta-arrow" aria-hidden="true">↗</span>
+            </a>
+        </nav>
+
+        <div class="corner-right">
+            <div class="corner-clock" aria-label="Hora local de Lisboa">
+                <span class="live-dot" aria-hidden="true"></span>
+                <span data-i18n="clockCity">LISBOA</span>
+                <span id="top-clock" class="clock-val">00:00:00</span>
+            </div>
+
+            <div class="lang-pill" role="group" aria-label="Idioma">
+                <button type="button" class="lang-btn is-active" data-lang-switch="pt" aria-pressed="true">PT</button>
+                <button type="button" class="lang-btn" data-lang-switch="en" aria-pressed="false">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- HERO: Full-Viewport Kinetic Graphic Poster -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-blobs" aria-hidden="true">
+                <span class="h-blob h-blob-cobalt"></span>
+                <span class="h-blob h-blob-lime"></span>
+            </div>
+
+            <div class="container hero-shell">
+                <div class="hero-eyebrow-row">
+                    <span class="eyebrow-chip">
+                        <span class="live-dot" aria-hidden="true"></span>
+                        <span data-i18n="heroAvail">Disponível para novos projetos</span>
+                    </span>
+                    <span class="eyebrow-meta" data-i18n="heroToplineLeft">ESTÚDIO DE DESIGN &amp; CONSULTORIA DE IA</span>
+                </div>
+
+                <!-- Oversized Poster Headline + Sculptural Kinetic Shapes -->
+                <div class="hero-poster-wrap">
+                    <h1 id="hero-title" class="hero-poster-title">
+                        <span class="poster-line" data-i18n="heroLine1">Design</span>
+                        <span class="poster-line poster-line-serif">
+                            <span data-i18n="heroLine2">que fala</span><span class="cobalt-dot">.</span>
+                        </span>
+                    </h1>
+
+                    <div class="hero-sculpture" id="hero-sculpture" aria-hidden="true">
+                        <div class="sculpt-shape sculpt-square" data-depth="18"></div>
+                        <div class="sculpt-shape sculpt-circle" data-depth="-24"></div>
+                        <div class="sculpt-shape sculpt-triangle" data-depth="28"></div>
+                        <span class="sculpt-caption" data-i18n="stageCaption">FORMA. COR. INTELIGÊNCIA.</span>
+                    </div>
+                </div>
+
+                <!-- Asymmetric 3-Column Bottom Strip -->
+                <div class="hero-bottom-grid">
+                    <div class="hero-col-kicker">
+                        <span class="mono-cap">00 / FOCUS</span>
+                        <p class="hero-kicker" data-i18n="heroKicker">Branding. Websites. Social Media. Serviços &amp; Consultoria de IA.</p>
+                    </div>
+
+                    <div class="hero-col-copy">
+                        <p class="hero-desc" data-i18n="heroDesc">
+                            Da identidade visual à edição de imagem com IA e automação de workflows. Criamos marcas, websites, virtual staging imobiliário e soluções práticas de Inteligência Artificial.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="k-btn k-btn-cobalt magnetic">
+                                <span class="k-btn-text"><span data-i18n="heroWorkLink">Explorar trabalhos</span></span>
+                                <span class="k-btn-disc" aria-hidden="true">↓</span>
+                            </a>
+                            <a href="#contact" class="k-btn k-btn-ink magnetic">
+                                <span class="k-btn-text"><span data-i18n="heroContactLink">Falar sobre uma ideia</span></span>
+                                <span class="k-btn-disc" aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Live Showreel Mini-Card -->
+                    <a href="#projects" class="hero-reel" id="hero-reel" aria-label="Pré-visualização de trabalhos">
+                        <div class="reel-media">
+                            <img id="reel-img" src="public/images/cases/lisboa-living.jpg" alt="V.GRAPHIKS Showreel">
+                            <span class="reel-pill" id="reel-tag">IA · VIRTUAL STAGING</span>
+                        </div>
+                        <div class="reel-foot">
+                            <span class="reel-title" id="reel-title">LISBOA LIVING</span>
+                            <span class="reel-index" id="reel-index">01 / 04</span>
+                        </div>
+                        <div class="reel-progress"><span id="reel-bar"></span></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- KLEIN COBALT STATEMENT BAND + OPPOSITE DOUBLE MARQUEE -->
+        <section class="cobalt-band" aria-label="Abordagem do estúdio">
+            <div class="double-marquee" aria-hidden="true">
+                <div class="dm-track dm-left">
+                    <span>BRANDING ✦ WEB DESIGN ✦ VIRTUAL STAGING IA ✦ CONSULTORIA DE IA ✦ AUTOMAÇÃO ✦ </span>
+                    <span>BRANDING ✦ WEB DESIGN ✦ VIRTUAL STAGING IA ✦ CONSULTORIA DE IA ✦ AUTOMAÇÃO ✦ </span>
+                </div>
+            </div>
+
+            <div class="container cobalt-inner">
+                <div class="cobalt-meta" data-reveal>
+                    <span class="lime-chip" data-i18n="introLabel">A FORMA COMO VEMOS</span>
+                    <span class="cobalt-sub" data-i18n="introFoot">DESIGN + ESTRATÉGIA + CONSULTORIA DE IA</span>
+                </div>
+
+                <p class="scrub-statement" id="scrub-statement">
+                    Uma boa ideia merece uma identidade à altura. Moldamos o que torna a tua marca <em>diferente</em> — no papel, no ecrã e com Inteligência Artificial.
+                </p>
+
+                <div class="cobalt-foot" data-reveal>
+                    <a href="#about" class="k-btn k-btn-lime magnetic">
+                        <span class="k-btn-text"><span data-i18n="introLink">Por dentro do estúdio</span></span>
+                        <span class="k-btn-disc" aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="double-marquee dm-bottom" aria-hidden="true">
+                <div class="dm-track dm-right">
+                    <span>LISBOA ✦ PORTUGAL ✦ DESIGN GRÁFICO ✦ WORKFLOWS IA ✦ IDENTIDADE VISUAL ✦ </span>
+                    <span>LISBOA ✦ PORTUGAL ✦ DESIGN GRÁFICO ✦ WORKFLOWS IA ✦ IDENTIDADE VISUAL ✦ </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 01 / PORTFOLIO: Dual View (Gallery + Interactive Index) -->
+        <section id="projects" class="projects section-pad">
+            <div class="container">
+                <div class="sec-head" data-reveal>
+                    <div>
+                        <span class="sec-badge">01 / <span data-i18n="projectsLabel">PORTFÓLIO</span></span>
+                        <h2>
+                            <span data-i18n="projectsHeading1">Trabalho</span>
+                            <em data-i18n="projectsHeading2">com voz própria.</em>
+                        </h2>
+                    </div>
+                    <p class="sec-aside" data-i18n="projectsAside">
+                        Identidades, experiências digitais e sistemas de IA. Cada projeto, uma linguagem distinta.
+                    </p>
+                </div>
+
+                <!-- Controls Bar: Sliding Filters + Unique Gallery/Index View Switch -->
+                <div class="work-controls" data-reveal>
+                    <div class="filter-bar" role="tablist" aria-label="Filtrar projetos">
+                        <span class="filter-indicator" aria-hidden="true"></span>
+                        <button class="filter-btn is-active" type="button" data-filter="all" data-i18n="filterAll">Todos</button>
+                        <button class="filter-btn" type="button" data-filter="branding" data-i18n="filterBranding">Branding</button>
+                        <button class="filter-btn" type="button" data-filter="digital" data-i18n="filterDigital">Web &amp; Digital</button>
+                        <button class="filter-btn" type="button" data-filter="ai" data-i18n="filterAi">IA &amp; Automação</button>
+                        <button class="filter-btn" type="button" data-filter="illustration" data-i18n="filterIllustration">Ilustração</button>
+                    </div>
+
+                    <div class="view-switch" role="group" aria-label="Modo de visualização">
+                        <button type="button" class="view-btn is-active" data-view="gallery" data-i18n="viewGallery">Galeria</button>
+                        <button type="button" class="view-btn" data-view="index" data-i18n="viewIndex">Índice</button>
+                    </div>
+                </div>
+
+                <!-- Featured 8 Case Studies (Local Themed Pages) -->
+                <div class="work-collection view-gallery" id="work-collection">
+                    <!-- 1. Mussulanda -->
+                    <a class="work-card is-tall" href="projects/mussulanda.html" data-category="branding" data-preview="public/images/cases/mussulanda.webp" data-reveal>
+                        <div class="work-media work-media-logo">
+                            <img src="public/images/cases/mussulanda.webp" alt="Logótipo Mussulanda" loading="lazy">
+                            <span class="work-num">01</span>
+                            <span class="work-chip" data-i18n="mussulandaCoverLabel">IDENTIDADE / LUANDA</span>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-tags">
+                                <span data-i18n="mussulandaTag1">Cliente real</span>
+                                <span data-i18n="mussulandaTag2">Logótipo</span>
+                            </div>
+                            <h3><span data-i18n="mussulandaTitle">Mussulanda — Uma marca em movimento</span> <span class="w-arrow">↗</span></h3>
+                            <p data-i18n="mussulandaDesc">Um símbolo para quem vive junto ao mar. Design de logótipo para uma marca de passeios em Luanda.</p>
+                            <div class="work-foot">
+                                <strong data-i18n="mussulandaProofVal">Design de logótipo.</strong>
+                                <span class="work-year">2026</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- 2. FOREST -->
+                    <a class="work-card" href="projects/forest.html" data-category="digital" data-preview="public/images/cases/forest.webp" data-reveal>
+                        <div class="work-media">
+                            <img src="public/images/cases/forest.webp" alt="FOREST 3D" loading="lazy">
+                            <span class="work-num">02</span>
+                            <span class="work-chip" data-i18n="forestCoverLabel">ARQUITETURA / EXPERIÊNCIA 3D</span>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-tags">
+                                <span data-i18n="tagConcept">Conceptual</span>
+                                <span data-i18n="forestTag2">WebGL · Arquitetura</span>
+                            </div>
+                            <h3><span data-i18n="forestTitle">FOREST — Arquitetura enraizada</span> <span class="w-arrow">↗</span></h3>
+                            <p data-i18n="forestDesc">Uma floresta interativa, uma casa de madeira modelada em 3D e uma experiência editorial sobre construção consciente.</p>
+                            <div class="work-foot">
+                                <strong data-i18n="forestProofVal">Identidade, website e experiência 3D.</strong>
+                                <span class="work-year">2026</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- 3. LISBOA LIVING -->
+                    <a class="work-card" href="projects/lisboa-living.html" data-category="ai" data-preview="public/images/cases/lisboa-living.jpg" data-reveal>
+                        <div class="work-media">
+                            <img src="public/images/cases/lisboa-living.jpg" alt="LISBOA LIVING Virtual Staging" loading="lazy">
+                            <span class="work-num">03</span>
+                            <span class="work-chip chip-lime" data-i18n="lisboaFoot">VIRTUAL STAGING · IMOBILIÁRIA</span>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-tags">
+                                <span data-i18n="tagAiProject">Projeto IA</span>
+                                <span data-i18n="lisboaTag2">Edição Imobiliária</span>
+                            </div>
+                            <h3><span data-i18n="lisboaTitle">LISBOA LIVING — Virtual Staging &amp; Luz IA</span> <span class="w-arrow">↗</span></h3>
+                            <p data-i18n="lisboaDesc">Edição de imagem com IA para imobiliárias: transformar divisões vazias e luz plana em anúncios prontos a publicar.</p>
+                            <div class="work-foot">
+                                <strong data-i18n="lisboaProofVal">Pipeline de virtual staging e visualizador Antes/Depois.</strong>
+                                <span class="work-year">2026</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- 4. KAIROS OPS -->
+                    <a class="work-card is-tall" href="projects/kairos-ops.html" data-category="ai" data-preview="public/images/cases/kairos-ops.webp" data-reveal>
+                        <div class="work-media work-media-dark">
+                            <img src="public/images/cases/kairos-ops.webp" alt="KAIROS OPS Consultoria IA" loading="lazy">
+                            <span class="work-num">04</span>
+                            <span class="work-chip chip-lime" data-i18n="kairosEyebrow">CONSULTORIA DE IA &amp; AUTOMAÇÃO</span>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-tags">
+                                <span data-i18n="tagAiProject">Projeto IA</span>
+                                <span data-i18n="kairosTag2">Empresas &amp; Workflows</span>
+                            </div>
+                            <h3><span data-i18n="kairosTitle">KAIROS OPS — Consultoria &amp; Automação IA</span> <span class="w-arrow">↗</span></h3>
+                            <p data-i18n="kairosDesc">Consultoria de IA, formação prática de equipas e workflows inteligentes para reduzir trabalho repetitivo em email, CRM e documentos.</p>
+                            <div class="work-foot">
+                                <strong data-i18n="kairosProofVal">Estratégia de IA, capacitação e três workflows ilustrativos.</strong>
+                                <span class="work-year">2026</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- 5. FORMA -->
+                    <a class="work-card" href="projects/forma.html" data-category="digital" data-preview="public/images/cases/forma.webp" data-reveal>
+                        <div class="work-media">
+                            <img src="public/images/cases/forma.webp" alt="FORMA Arquitetura" loading="lazy">
+                            <span class="work-num">05</span>
+                            <span class="work-chip">ARQUITETURA / PRECISÃO</span>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-tags">
+                                <span data-i18n="tagConcept">Conceptual</span>
+                                <span data-i18n="formaTag2">Conceito Interativo</span>
+                            </div>
+                            <h3><span data-i18n="formaTitle">FORMA — Arquitetura &amp; Construção</span> <span class="w-arrow">↗</span></h3>
+                            <p data-i18n="formaDesc">Arquitetura e construção de luxo. Direção industrial, fotografia conceptual e precisão material.</p>
+                            <div class="work-foot">
+                                <strong data-i18n="formaProofVal">Website e imagética arquitetónica conceptual.</strong>
+                                <span class="work-year">2026</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- 6. LEXORA -->
+                    <a class="work-card" href="projects/lexora.html" data-category="digital" data-preview="public/images/project1.png" data-reveal>
+                        <div class="work-media work-media-cobalt">
+                            <div class="typo-cover">
+                                <span class="tc-kicker">ADVOCACIA EMPRESARIAL</span>
+                                <span class="tc-title">LEXORA</span>
+                                <span class="tc-sub">Ao lado de quem faz acontecer.</span>
+                            </div>
+                            <span class="work-num">06</span>
+                            <span class="work-chip">DIREÇÃO DIGITAL</span>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-tags">
+                                <span data-i18n="tagConcept">Conceptual</span>
+                                <span data-i18n="lexoraTag2">Direção Digital</span>
+                            </div>
+                            <h3><span data-i18n="lexoraTitle">LEXORA — Advocacia Empresarial</span> <span class="w-arrow">↗</span></h3>
+                            <p data-i18n="lexoraDesc">Conceito de website para sociedade de advogados: áreas de prática, abordagem e contacto estruturados para leitura imediata.</p>
+                            <div class="work-foot">
+                                <strong data-i18n="lexoraProofVal">Identidade e website conceptual.</strong>
+                                <span class="work-year">2026</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- 7. VOLTA -->
+                    <a class="work-card" href="projects/volta.html" data-category="branding" data-preview="public/images/cases/volta.webp" data-reveal>
+                        <div class="work-media">
+                            <img src="public/images/cases/volta.webp" alt="VOLTA Lisboa" loading="lazy">
+                            <span class="work-num">07</span>
+                            <span class="work-chip">VOLTA · LISBOA</span>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-tags">
+                                <span data-i18n="tagConcept">Conceptual</span>
+                                <span data-i18n="voltaTag2">Reservas</span>
+                            </div>
+                            <h3><span data-i18n="voltaTitle">VOLTA — Lisboa ao seu ritmo</span> <span class="w-arrow">↗</span></h3>
+                            <p data-i18n="voltaDesc">Marca de tours privados que transforma as colinas, miradouros e ruas de Lisboa numa experiência leve e luminosa.</p>
+                            <div class="work-foot">
+                                <strong data-i18n="voltaProofVal">Identidade, landing page e ecrã de reservas.</strong>
+                                <span class="work-year">2026</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- 8. OVERSEAS -->
+                    <a class="work-card" href="projects/overseas.html" data-category="digital" data-preview="public/images/cases/overseas.jpg" data-reveal>
+                        <div class="work-media">
+                            <img src="public/images/cases/overseas.jpg" alt="OVERSEAS Global Freight" loading="lazy">
+                            <span class="work-num">08</span>
+                            <span class="work-chip" data-i18n="overseasCoverLabel">MAR / TERRA / AR · 3D INTERATIVO</span>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-tags">
+                                <span data-i18n="tagConcept">Conceptual</span>
+                                <span data-i18n="overseasTag2">Website · 3D Interativo</span>
+                            </div>
+                            <h3><span data-i18n="overseasTitle">OVERSEAS — Global Freight</span> <span class="w-arrow">↗</span></h3>
+                            <p data-i18n="overseasDesc">Website de logística internacional com modelos 3D interativos, mapa de rotas mundiais e planeamento de cargas.</p>
+                            <div class="work-foot">
+                                <strong data-i18n="overseasProofVal">Identidade, website responsivo, frota 3D e mapa interativo.</strong>
+                                <span class="work-year">2026</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Local Studio Archive Filmstrip (Modal Lightbox) -->
+                <div class="archive-band" data-reveal>
+                    <div class="archive-head">
+                        <span class="sec-badge" data-i18n="archiveLabel">ARQUIVO DE ESTÚDIO (2023–2024)</span>
+                    </div>
+
+                    <div class="archive-grid">
+                        <article class="archive-card" data-category="branding" data-project-index="0" tabindex="0" role="button">
+                            <div class="archive-media"><img src="public/images/project1.png" alt="Identidade Bauhaus" loading="lazy"></div>
+                            <div class="archive-body">
+                                <div class="work-tags"><span>Branding</span><span>Design Gráfico</span></div>
+                                <h3>Identidade Bauhaus</h3>
+                                <p>Identidade visual inspirada no movimento Bauhaus, com formas geométricas primárias e tipografia forte.</p>
+                            </div>
+                        </article>
+
+                        <article class="archive-card" data-category="illustration" data-project-index="1" tabindex="0" role="button">
+                            <div class="archive-media"><img src="public/images/project2.png" alt="Linhas Orgânicas" loading="lazy"></div>
+                            <div class="archive-body">
+                                <div class="work-tags"><span>Ilustração</span><span>Arte</span></div>
+                                <h3>Linhas Orgânicas</h3>
+                                <p>Ilustração abstrata com linhas fluidas e paleta terrosa.</p>
+                            </div>
+                        </article>
+
+                        <article class="archive-card" data-category="branding" data-project-index="2" tabindex="0" role="button">
+                            <div class="archive-media"><img src="public/images/surf1.png" alt="Surfari" loading="lazy"></div>
+                            <div class="archive-body">
+                                <div class="work-tags"><span>Branding</span><span>Print</span></div>
+                                <h3>Surfari</h3>
+                                <p>Branding completo para escola de surf — flyers, preçários e identidade visual.</p>
+                            </div>
+                        </article>
+
+                        <article class="archive-card" data-category="digital" data-project-index="3" tabindex="0" role="button">
+                            <div class="archive-media"><img src="public/images/app.png" alt="The Furnish" loading="lazy"></div>
+                            <div class="archive-body">
+                                <div class="work-tags"><span>UI/UX</span><span>App Design</span></div>
+                                <h3>The Furnish</h3>
+                                <p>Design de interface para e-commerce de mobiliário com experiência de compra intuitiva.</p>
+                            </div>
+                        </article>
+
+                        <article class="archive-card" data-category="digital" data-project-index="4" tabindex="0" role="button">
+                            <div class="archive-media"><img src="public/images/f1.png" alt="Furniture Store" loading="lazy"></div>
+                            <div class="archive-body">
+                                <div class="work-tags"><span>Web Design</span><span>E-commerce</span></div>
+                                <h3>Furniture Store</h3>
+                                <p>Web design para loja online de mobiliário com catálogo interativo.</p>
+                            </div>
+                        </article>
+
+                        <article class="archive-card" data-category="branding" data-project-index="5" tabindex="0" role="button">
+                            <div class="archive-media"><img src="public/images/surf2.png" alt="Surfari — Logótipos" loading="lazy"></div>
+                            <div class="archive-body">
+                                <div class="work-tags"><span>Logo Design</span><span>Branding</span></div>
+                                <h3>Surfari — Logótipos</h3>
+                                <p>Conceitos de logótipos para a marca Surfari, explorando formas costeiras.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02 / SERVICES: Carbon Stage with Interactive Tabbed Ribbons -->
+        <section id="services" class="services-stage section-pad">
+            <div class="container">
+                <div class="sec-head sec-head-dark" data-reveal>
+                    <div>
+                        <span class="sec-badge sec-badge-lime">02 / <span data-i18n="servicesLabel">SERVIÇOS</span></span>
+                        <h2>
+                            <span data-i18n="servicesHeading1">Da ideia</span>
+                            <em data-i18n="servicesHeading2">à expressão.</em>
+                        </h2>
+                    </div>
+                    <div class="services-controls">
+                        <p class="sec-aside" data-i18n="servicesAside">
+                            O que podemos construir juntos — do design gráfico à Inteligência Artificial aplicada ao negócio.
+                        </p>
+                        <div class="svc-tabs" role="tablist" aria-label="Filtrar serviços">
+                            <button type="button" class="svc-tab is-active" data-svc-filter="all" data-i18n="svcTabAll">Todos (08)</button>
+                            <button type="button" class="svc-tab" data-svc-filter="design" data-i18n="svcTabDesign">Design &amp; Marca</button>
+                            <button type="button" class="svc-tab" data-svc-filter="ai" data-i18n="svcTabAi">Inteligência Artificial</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-ribbons">
+                    <article class="svc-ribbon" data-svc-group="design" data-preview="public/images/project1.png" data-reveal>
+                        <span class="svc-num">01</span>
+                        <h3 data-i18n="s1Title">Branding &amp; Identidade</h3>
+                        <p data-i18n="s1Desc">Logótipos, cor, tipografia e um sistema visual que funciona em todos os pontos de contacto da tua marca.</p>
+                        <span class="svc-disc" aria-hidden="true">↗</span>
+                    </article>
+
+                    <article class="svc-ribbon" data-svc-group="design" data-preview="public/images/app.png" data-reveal>
+                        <span class="svc-num">02</span>
+                        <h3 data-i18n="s2Title">Web Design</h3>
+                        <p data-i18n="s2Desc">Estrutura, interface e desenvolvimento. Websites pensados para apresentar o teu negócio e gerar ação.</p>
+                        <span class="svc-disc" aria-hidden="true">↗</span>
+                    </article>
+
+                    <article class="svc-ribbon" data-svc-group="design" data-preview="public/images/surf1.png" data-reveal>
+                        <span class="svc-num">03</span>
+                        <h3 data-i18n="s3Title">Social Media</h3>
+                        <p data-i18n="s3Desc">Direção visual, templates e peças para comunicar com consistência em todos os canais sociais.</p>
+                        <span class="svc-disc" aria-hidden="true">↗</span>
+                    </article>
+
+                    <article class="svc-ribbon" data-svc-group="design" data-preview="public/images/project2.png" data-reveal>
+                        <span class="svc-num">04</span>
+                        <h3 data-i18n="s4Title">Design Gráfico</h3>
+                        <p data-i18n="s4Desc">De cartões de visita a cartazes. Materiais impressos e digitais executados com o mesmo rigor formal.</p>
+                        <span class="svc-disc" aria-hidden="true">↗</span>
+                    </article>
+
+                    <article class="svc-ribbon" data-svc-group="ai" data-preview="public/images/cases/lisboa-living.jpg" data-reveal>
+                        <span class="svc-num">05</span>
+                        <h3 data-i18n="s5Title">Edição de Imagem com IA</h3>
+                        <p data-i18n="s5Desc">Edição de imagem com IA para imobiliárias e marcas: virtual staging, remoção de objetos, melhoria de luz natural e limpeza de fachadas.</p>
+                        <span class="svc-disc" aria-hidden="true">↗</span>
+                    </article>
+
+                    <article class="svc-ribbon" data-svc-group="ai" data-preview="public/images/cases/forma.webp" data-reveal>
+                        <span class="svc-num">06</span>
+                        <h3 data-i18n="s6Title">Visuais &amp; Mockups com IA</h3>
+                        <p data-i18n="s6Desc">Ambientes de produto, variações de campanha e adaptação visual rápida para redes sociais, fiel à identidade da marca.</p>
+                        <span class="svc-disc" aria-hidden="true">↗</span>
+                    </article>
+
+                    <article class="svc-ribbon" data-svc-group="ai" data-preview="public/images/cases/kairos-ops.webp" data-reveal>
+                        <span class="svc-num">07</span>
+                        <h3 data-i18n="s7Title">Formação &amp; Estratégia de IA</h3>
+                        <p data-i18n="s7Desc">Ensinamos empresas a usar IA no dia a dia: workshops por departamento, bibliotecas de prompts, governança de dados e ferramentas certas.</p>
+                        <span class="svc-disc" aria-hidden="true">↗</span>
+                    </article>
+
+                    <article class="svc-ribbon" data-svc-group="ai" data-preview="public/images/f2.png" data-reveal>
+                        <span class="svc-num">08</span>
+                        <h3 data-i18n="s8Title">Workflows &amp; Agentes de IA</h3>
+                        <p data-i18n="s8Desc">Workflows automatizados ligados a WhatsApp, email, CRM, propostas e documentos para poupar horas todas as semanas.</p>
+                        <span class="svc-disc" aria-hidden="true">↗</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03 / ABOUT: Sculptural Cards + Giant Kinetic Numbers -->
+        <section id="about" class="about section-pad">
+            <div class="container">
+                <div class="sec-head" data-reveal>
+                    <div>
+                        <span class="sec-badge">03 / <span data-i18n="aboutLabel">SOBRE</span></span>
+                        <h2>
+                            <span data-i18n="aboutHeading1">Estúdio pequeno.</span>
+                            <em data-i18n="aboutHeading2">Ideias com espaço.</em>
+                        </h2>
+                    </div>
+                </div>
+
+                <div class="about-mosaic">
+                    <div class="about-card-main" data-reveal>
+                        <p class="about-lead" data-i18n="aboutLead">
+                            Somos a V.GRAPHIKS. Um estúdio independente em Lisboa onde a geometria encontra a intuição, a cor tem sempre voz e a IA multiplica resultados.
+                        </p>
+                        <p class="about-body" data-i18n="aboutBody">
+                            Trabalhamos de perto contigo para compreender o negócio — do branding e design gráfico à edição de imagem com IA para imobiliárias, formação de equipas e workflows automatizados — sempre com clareza e atenção ao detalhe.
+                        </p>
+                    </div>
+
+                    <div class="about-stat-stack">
+                        <div class="stat-pill stat-cobalt" data-reveal>
+                            <div class="stat-big"><span class="stat-number" data-count="50">0</span><span>+</span></div>
+                            <span class="stat-cap" data-i18n="stat1">Projetos Entregues</span>
+                        </div>
+                        <div class="stat-pill stat-lime" data-reveal>
+                            <div class="stat-big"><span class="stat-number" data-count="3">0</span></div>
+                            <span class="stat-cap" data-i18n="stat2">Anos de Experiência</span>
+                        </div>
+                        <div class="stat-pill stat-dark" data-reveal>
+                            <div class="stat-big">24h</div>
+                            <span class="stat-cap" data-i18n="stat3">Entrega Virtual Staging IA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04 / FAQ: Smooth Animated Accordion -->
+        <section id="faq" class="faq section-pad" aria-labelledby="faq-heading">
+            <div class="container faq-grid">
+                <div class="faq-left" data-reveal>
+                    <span class="sec-badge">04 / FAQ</span>
+                    <h2 id="faq-heading">
+                        <span data-i18n="faqHeading1">Perguntas</span>
+                        <em data-i18n="faqHeading2">frequentes.</em>
+                    </h2>
+                    <p class="sec-aside" data-i18n="faqAside">
+                        Respostas diretas sobre design gráfico, branding, edição imobiliária com IA e consultoria de IA para empresas.
+                    </p>
+                </div>
+
+                <div class="faq-accordion" data-reveal>
+                    <div class="faq-box is-open">
+                        <button type="button" class="faq-trigger" aria-expanded="true">
+                            <span data-i18n="faq1Q">Que serviços de design gráfico, logótipos e web design oferece a V.GRAPHIKS?</span>
+                            <span class="faq-plus" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-panel">
+                            <div class="faq-panel-inner">
+                                <p data-i18n="faq1A">A V.GRAPHIKS desenha identidades visuais completas, logótipos à medida, websites responsivos, landing pages interativas, sistemas visuais para redes sociais e design gráfico impresso ou digital a partir de Lisboa para clientes em Portugal e no mundo.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-box">
+                        <button type="button" class="faq-trigger" aria-expanded="false">
+                            <span data-i18n="faq2Q">Como funciona a consultoria de IA, formação de equipas e automação de workflows?</span>
+                            <span class="faq-plus" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-panel">
+                            <div class="faq-panel-inner">
+                                <p data-i18n="faq2A">Auditamos os bloqueios repetitivos do dia a dia, realizamos workshops práticos por departamento com um guia de prompts à medida e construímos workflows automatizados de IA ligados a email, WhatsApp, CRM, propostas e documentos internos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-box">
+                        <button type="button" class="faq-trigger" aria-expanded="false">
+                            <span data-i18n="faq3Q">Como funciona a edição de imagem com IA e o virtual staging para imobiliárias?</span>
+                            <span class="faq-plus" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-panel">
+                            <div class="faq-panel-inner">
+                                <p data-i18n="faq3A">A partir de fotografias reais do imóvel, o nosso pipeline de IA mobilia divisões vazias (virtual staging), remove desarrumação de obras, melhora a luz solar natural e substitui céus nublados em 24 horas, preservando 100% da geometria real do espaço.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-box">
+                        <button type="button" class="faq-trigger" aria-expanded="false">
+                            <span data-i18n="faq4Q">Como posso pedir um orçamento ou marcar uma consulta de design e IA?</span>
+                            <span class="faq-plus" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-panel">
+                            <div class="faq-panel-inner">
+                                <p data-i18n="faq4A">Contacta-nos diretamente por email (v.graphikscorp@gmail.com), WhatsApp ou telefone (+351 933 402 201) com os objetivos e prazo do teu projeto para receberes uma proposta clara e sem compromisso.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT FINALE: Klein Cobalt + Deep Carbon -->
+        <section id="contact" class="contact-finale">
+            <canvas id="contact-canvas" aria-hidden="true"></canvas>
+
+            <div class="container contact-shell">
+                <div class="contact-top-strip">
+                    <span data-i18n="clockBanner">UMA BOA CONVERSA É O PRIMEIRO PASSO.</span>
+                    <div class="contact-clock-pill">
+                        <span class="live-dot" aria-hidden="true"></span>
+                        <span data-i18n="clockCity">LISBOA</span>
+                        <span id="clock">00:00:00</span>
+                    </div>
+                </div>
+
+                <div class="contact-main-grid">
+                    <div class="contact-copy" data-reveal>
+                        <h2>
+                            <span data-i18n="contactHeading1">Vamos dar forma</span><br>
+                            <em data-i18n="contactHeading2">à tua ideia</em><span class="lime-dot">.</span>
+                        </h2>
+                        <p class="contact-desc" data-i18n="contactDesc">
+                            Diz-nos o que precisas — branding, website, redes sociais, edição de imagem com IA ou workflows e formação de IA para a tua empresa. Partilha o teu negócio e prazo.
+                        </p>
+                        <div class="direct-pills">
+                            <a href="tel:+351933402201" class="direct-pill">+351 933 402 201</a>
+                            <button id="copy-email-btn" class="direct-pill copy-pill" type="button" data-email="v.graphikscorp@gmail.com">
+                                <span>v.graphikscorp@gmail.com</span>
+                                <span class="copy-tag" data-i18n="copyLabel">Copiar</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="contact-ctas" data-reveal>
+                        <p class="contact-cta-label" data-i18n="contactActionLabel">NOVO PROJETO OU CONSULTORIA DE IA? VAMOS CONVERSAR.</p>
+                        <a id="email-btn" class="k-btn k-btn-lime k-btn-lg magnetic" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=v.graphikscorp@gmail.com" target="_blank" rel="noopener">
+                            <span class="k-btn-text"><span data-i18n="emailBtnText">Falar sobre uma ideia</span></span>
+                            <span class="k-btn-disc" aria-hidden="true">↗</span>
+                        </a>
+                        <a id="whatsapp-btn" class="k-btn k-btn-ghost-light k-btn-lg magnetic" href="https://wa.me/351933402201" target="_blank" rel="noopener">
+                            <span class="k-btn-text"><span data-i18n="whatsappBtnText">Conversar no WhatsApp</span></span>
+                            <span class="k-btn-disc" aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </div>
+
+                <footer class="footer-row">
+                    <div class="footer-socials">
+                        <a href="https://instagram.com/v.graphiks" target="_blank" rel="noopener">Instagram ↗</a>
+                        <a href="https://behance.net/vgraphiks" target="_blank" rel="noopener">Behance ↗</a>
+                    </div>
+                    <p class="credits" data-i18n="credits">© 2026 V.GRAPHIKS — Todos os direitos reservados</p>
+                    <button id="back-to-top" class="top-pill magnetic" type="button" data-i18n="backToTop">Topo ↑</button>
+                </footer>
+            </div>
+
+            <div class="giant-signature" aria-hidden="true">
+                <span>V.GRAPHIKS<sup>®</sup></span>
+            </div>
+        </section>
+    </main>
+
+    <!-- Archive Lightbox Modal -->
+    <div id="project-modal" class="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="project-modal-backdrop"></div>
+        <div class="project-modal-dialog">
+            <button id="modal-close" class="modal-close" type="button" aria-label="Fechar projeto">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M18 6L6 18M6 6l12 12"/>
+                </svg>
+            </button>
+            <div class="modal-media">
+                <img id="modal-img" src="" alt="">
+            </div>
+            <div class="modal-body">
+                <div class="modal-meta">
+                    <div id="modal-tags" class="work-tags"></div>
+                    <span id="modal-year" class="work-year"></span>
+                </div>
+                <h3 id="modal-title"></h3>
+                <p id="modal-desc"></p>
+                <div class="modal-nav">
+                    <button id="modal-prev" class="modal-nav-btn" type="button">← Anterior</button>
+                    <button id="modal-next" class="modal-nav-btn" type="button">Seguinte →</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
