@@ -1,4 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <rect width="100" height="100" fill="none"/>
-  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-family="Syne, sans-serif" font-weight="800" font-size="80" fill="#fdb913">V.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" fill="none">
+  <rect width="36" height="36" rx="8" fill="#F4F1EA"/>
+  <g transform="translate(3.24 5.29) scale(0.82)">
+    <path d="M24.9 3H32.6C33.7 3 34.4 4.1 33.9 5.1L29.1 14.5H19.4L24.9 3Z" fill="#7FB800"/>
+    <path d="M19.4 14.5H29.1L22.9 26.7C22.4 27.5 21.6 28 20.6 28H15.4L19.4 14.5Z" fill="#101216"/>
+    <path d="M2.1 5.1C1.6 4.1 2.3 3 3.4 3H10.8C11.6 3 12.3 3.5 12.7 4.2L22.9 26.7C22.5 27.5 21.7 28 20.8 28H15.2C14.3 28 13.5 27.5 13.1 26.7L2.1 5.1Z" fill="#153CE8"/>
+  </g>
 </svg>

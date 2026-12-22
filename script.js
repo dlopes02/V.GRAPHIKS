@@ -30,6 +30,9 @@
 
     const i18n = {
         pt: {
+            pageTitle: "V.GRAPHIKS — Design Gráfico, Branding & Consultoria de IA em Lisboa",
+            pageDescription: "V.GRAPHIKS é um estúdio independente de design gráfico e consultoria de Inteligência Artificial em Lisboa: branding, logótipos, web design, virtual staging imobiliário com IA, formação de equipas e workflows automatizados.",
+            skipToContent: "Saltar para o conteúdo",
             menuLabel: "MENU",
             menuClose: "FECHAR",
             dockHome: "Início",
@@ -46,6 +49,9 @@
             heroLine2: "que fala",
             stageCaption: "FORMA. COR. INTELIGÊNCIA.",
             heroKicker: "Branding. Websites. Social Media. Serviços & Consultoria de IA.",
+            heroMetaLocKey: "BASE",
+            heroMetaScopeKey: "ÂMBITO",
+            heroMetaScopeVal: "PORTUGAL & INTERNACIONAL",
             heroDesc: "Da identidade visual à edição de imagem com IA e automação de workflows. Criamos marcas, websites, virtual staging imobiliário e soluções práticas de Inteligência Artificial.",
             heroWorkLink: "Explorar trabalhos",
             heroContactLink: "Falar sobre uma ideia",
@@ -58,7 +64,10 @@
             projectsLabel: "PORTFÓLIO",
             projectsHeading1: "Trabalho",
             projectsHeading2: "com voz própria.",
+            projectsMetaCount: "08 CASOS · 06 ARQUIVO",
             projectsAside: "Identidades, experiências digitais e sistemas de IA. Cada projeto, uma linguagem distinta.",
+            countSingular: "projeto",
+            countPlural: "projetos",
             filterAll: "Todos",
             filterBranding: "Branding",
             filterDigital: "Web & Digital",
@@ -134,6 +143,11 @@
             aboutLabel: "SOBRE",
             aboutHeading1: "Estúdio pequeno.",
             aboutHeading2: "Ideias com espaço.",
+            aboutMeta1: "ESTÚDIO INDEPENDENTE",
+            aboutAside: "Acompanhamento direto sem intermediários — combinando rigor gráfico, velocidade de execução e soluções reais de IA.",
+            aboutPillar1: "Direção criativa e identidade com intenção",
+            aboutPillar2: "Contacto direto com quem desenha e executa",
+            aboutPillar3: "IA aplicada a resultados reais de negócio",
             aboutLead: "Somos a V.GRAPHIKS. Um estúdio independente em Lisboa onde a geometria encontra a intuição, a cor tem sempre voz e a IA multiplica resultados.",
             aboutBody: "Trabalhamos de perto contigo para compreender o negócio — do branding e design gráfico à edição de imagem com IA para imobiliárias, formação de equipas e workflows automatizados — sempre com clareza e atenção ao detalhe.",
             stat1: "Projetos Entregues",
@@ -158,6 +172,11 @@
             copyLabel: "Copiar",
             copiedLabel: "Copiado!",
             contactActionLabel: "NOVO PROJETO OU CONSULTORIA DE IA? VAMOS CONVERSAR.",
+            contactSpec1Key: "RESPOSTA",
+            contactSpec1Val: "< 24h úteis",
+            contactSpec2Key: "IDIOMAS",
+            contactSpec3Key: "ESTADO",
+            contactSpec3Val: "Disponível",
             emailBtnText: "Falar sobre uma ideia",
             whatsappBtnText: "Conversar no WhatsApp",
             credits: "© 2026 V.GRAPHIKS — Todos os direitos reservados",
@@ -167,6 +186,9 @@
             modalCloseAria: "Fechar projeto"
         },
         en: {
+            pageTitle: "V.GRAPHIKS — Graphic Design, Branding & AI Consulting in Lisbon",
+            pageDescription: "V.GRAPHIKS is an independent graphic design studio and AI consulting practice in Lisbon: branding, logos, web design, real estate AI virtual staging, team training, and automated workflows.",
+            skipToContent: "Skip to content",
             menuLabel: "MENU",
             menuClose: "CLOSE",
             dockHome: "Home",
@@ -183,6 +205,9 @@
             heroLine2: "that speaks",
             stageCaption: "FORM. COLOR. INTELLIGENCE.",
             heroKicker: "Branding. Websites. Social Media. AI Services & Consulting.",
+            heroMetaLocKey: "BASED IN",
+            heroMetaScopeKey: "SCOPE",
+            heroMetaScopeVal: "PORTUGAL & WORLDWIDE",
             heroDesc: "From visual identity to AI image editing and workflow automation. We craft brands, websites, real estate staging, and practical AI solutions.",
             heroWorkLink: "Explore our work",
             heroContactLink: "Talk about an idea",
@@ -195,7 +220,10 @@
             projectsLabel: "PORTFOLIO",
             projectsHeading1: "Work",
             projectsHeading2: "with its own voice.",
+            projectsMetaCount: "08 CASES · 06 ARCHIVE",
             projectsAside: "Identities, digital experiences, and AI systems. Every project, a distinct language.",
+            countSingular: "project",
+            countPlural: "projects",
             filterAll: "All",
             filterBranding: "Branding",
             filterDigital: "Web & Digital",
@@ -271,6 +299,11 @@
             aboutLabel: "ABOUT",
             aboutHeading1: "Small studio.",
             aboutHeading2: "Ideas with room.",
+            aboutMeta1: "INDEPENDENT STUDIO",
+            aboutAside: "Direct collaboration with no middle layers — pairing graphic rigor, fast turnaround, and practical AI systems.",
+            aboutPillar1: "Intentional creative direction and visual identity",
+            aboutPillar2: "Direct collaboration with the people building it",
+            aboutPillar3: "Practical AI built for measurable business impact",
             aboutLead: "We are V.GRAPHIKS. An independent studio in Lisbon where geometry meets intuition, color always has a voice, and AI multiplies results.",
             aboutBody: "We work closely with you to understand the business — from branding and graphic design to real estate AI image editing, team training, and automated workflows — always with clarity and attention to detail.",
             stat1: "Projects Delivered",
@@ -295,6 +328,11 @@
             copyLabel: "Copy",
             copiedLabel: "Copied!",
             contactActionLabel: "NEW PROJECT OR AI CONSULTING? LET’S TALK.",
+            contactSpec1Key: "RESPONSE",
+            contactSpec1Val: "< 24h business",
+            contactSpec2Key: "LANGUAGES",
+            contactSpec3Key: "STATUS",
+            contactSpec3Val: "Available",
             emailBtnText: "Talk about an idea",
             whatsappBtnText: "Chat on WhatsApp",
             credits: "© 2026 V.GRAPHIKS — All rights reserved",
@@ -325,11 +363,10 @@
     };
 
     /* =========================================================
-       Cobalt Curtain Preloader
+       Studio Entry Preloader (~650ms clean wipe)
        ========================================================= */
     function initPreloader() {
         const preloader = document.getElementById("preloader");
-        const countEl = document.getElementById("preloader-count");
         const barFill = document.getElementById("preloader-bar-fill");
 
         if (!preloader || prefersReducedMotion) {
@@ -338,24 +375,24 @@
             return;
         }
 
-        const duration = 850;
+        const duration = 600;
         const start = performance.now();
 
         const tick = (now) => {
             const p = Math.min((now - start) / duration, 1);
             const eased = 1 - Math.pow(1 - p, 3);
-            const val = Math.round(eased * 100);
-            if (countEl) countEl.textContent = String(val).padStart(2, "0");
-            if (barFill) barFill.style.width = `${val}%`;
+            if (barFill) barFill.style.width = `${Math.round(eased * 100)}%`;
 
             if (p < 1) {
                 window.requestAnimationFrame(tick);
             } else {
-                preloader.classList.add("is-done");
-                document.body.classList.add("page-ready");
                 window.setTimeout(() => {
-                    preloader.style.display = "none";
-                }, 1000);
+                    preloader.classList.add("is-done");
+                    document.body.classList.add("page-ready");
+                    window.setTimeout(() => {
+                        preloader.style.display = "none";
+                    }, 700);
+                }, 120);
             }
         };
 
@@ -363,21 +400,9 @@
     }
 
     /* =========================================================
-       Magnetic Buttons & Hero Sculpture Parallax
+       Hero Sculpture Parallax
        ========================================================= */
     if (isFinePointer && !prefersReducedMotion) {
-        document.querySelectorAll(".magnetic").forEach((el) => {
-            el.addEventListener("mousemove", (e) => {
-                const r = el.getBoundingClientRect();
-                const ox = (e.clientX - r.left - r.width / 2) * 0.24;
-                const oy = (e.clientY - r.top - r.height / 2) * 0.24;
-                el.style.transform = `translate3d(${ox}px, ${oy}px, 0)`;
-            });
-            el.addEventListener("mouseleave", () => {
-                el.style.transform = "";
-            });
-        });
-
         const heroEl = document.querySelector(".hero");
         const sculptShapes = document.querySelectorAll(".sculpt-shape");
         if (heroEl && sculptShapes.length > 0) {
@@ -397,6 +422,57 @@
             });
         }
     }
+
+    /* =========================================================
+       Accessible Mobile Navigation Drawer
+       ========================================================= */
+    const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+    const mobileDrawer = document.getElementById("mobile-drawer");
+    const mobileDrawerClose = document.getElementById("mobile-drawer-close");
+    const mobileDrawerBackdrop = document.getElementById("mobile-drawer-backdrop");
+    const drawerLinks = mobileDrawer ? mobileDrawer.querySelectorAll("a") : [];
+
+    function getFocusable(container) {
+        if (!container) return [];
+        return Array.from(
+            container.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')
+        );
+    }
+
+    function openDrawer() {
+        if (!mobileDrawer || !mobileMenuBtn) return;
+        mobileDrawer.classList.add("is-open");
+        mobileDrawer.setAttribute("aria-hidden", "false");
+        mobileMenuBtn.setAttribute("aria-expanded", "true");
+        document.body.classList.add("no-scroll");
+        if (mobileDrawerClose) mobileDrawerClose.focus();
+    }
+
+    function closeDrawer(restoreFocus) {
+        if (!mobileDrawer || !mobileDrawer.classList.contains("is-open")) return;
+        mobileDrawer.classList.remove("is-open");
+        mobileDrawer.setAttribute("aria-hidden", "true");
+        if (mobileMenuBtn) mobileMenuBtn.setAttribute("aria-expanded", "false");
+        if (!modal || !modal.classList.contains("open")) {
+            document.body.classList.remove("no-scroll");
+        }
+        if (restoreFocus && mobileMenuBtn) mobileMenuBtn.focus();
+    }
+
+    if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener("click", () => {
+            if (mobileDrawer && mobileDrawer.classList.contains("is-open")) {
+                closeDrawer(true);
+            } else {
+                openDrawer();
+            }
+        });
+    }
+    if (mobileDrawerClose) mobileDrawerClose.addEventListener("click", () => closeDrawer(true));
+    if (mobileDrawerBackdrop) mobileDrawerBackdrop.addEventListener("click", () => closeDrawer(true));
+    drawerLinks.forEach((link) => {
+        link.addEventListener("click", () => closeDrawer(false));
+    });
 
     /* =========================================================
        Floating Top Command Dock (Scroll-Spy Pill)
@@ -513,6 +589,10 @@
        ========================================================= */
     const floatPreview = document.getElementById("float-preview");
     const floatImg = document.getElementById("float-preview-img");
+    const floatTypo = document.getElementById("float-preview-typo");
+    const fptKicker = document.getElementById("fpt-kicker");
+    const fptTitle = document.getElementById("fpt-title");
+    const fptSub = document.getElementById("fpt-sub");
     const workCollection = document.getElementById("work-collection");
 
     if (isFinePointer && !prefersReducedMotion && floatPreview && floatImg) {
@@ -542,8 +622,21 @@
         const bindPreview = (el, onlyInIndexMode) => {
             el.addEventListener("mouseenter", () => {
                 if (onlyInIndexMode && (!workCollection || !workCollection.classList.contains("view-index"))) return;
+                const typoTitle = el.getAttribute("data-preview-typo");
                 const src = el.getAttribute("data-preview");
-                if (src && floatImg.getAttribute("src") !== src) floatImg.src = src;
+                if (typoTitle && floatTypo) {
+                    if (fptKicker) fptKicker.textContent = el.getAttribute("data-preview-kicker") || "";
+                    if (fptTitle) fptTitle.textContent = typoTitle;
+                    if (fptSub) fptSub.textContent = el.getAttribute("data-preview-sub") || "";
+                    floatTypo.hidden = false;
+                    floatPreview.classList.add("is-typo");
+                } else if (src) {
+                    if (floatTypo) floatTypo.hidden = true;
+                    floatPreview.classList.remove("is-typo");
+                    if (floatImg.getAttribute("src") !== src) floatImg.src = src;
+                } else {
+                    return;
+                }
                 cx = tx;
                 cy = ty;
                 showing = true;
@@ -560,63 +653,31 @@
     }
 
     /* =========================================================
-       Scroll-Scrubbed Cobalt Statement + Unified Scroll Loop
+       Cobalt Statement & Unified Scroll Loop
        ========================================================= */
     const scrubEl = document.getElementById("scrub-statement");
-    let scrubWords = [];
 
-    function buildScrubStatement(lang) {
+    function renderStatement(lang) {
         if (!scrubEl) return;
         const dict = i18n[lang];
         if (!dict) return;
-
-        const wrap = (text, isEm) =>
-            text
-                .trim()
-                .split(/\s+/)
-                .filter(Boolean)
-                .map((w) => `<span class="s-word${isEm ? " is-em" : ""}">${w}</span>`)
-                .join(" ");
-
-        scrubEl.innerHTML = [
-            wrap(dict.introPart1, false),
-            wrap(dict.introEmphasis, true),
-            wrap(dict.introPart2, false)
-        ].join(" ");
-
-        scrubWords = Array.from(scrubEl.querySelectorAll(".s-word"));
-        updateScroll();
+        scrubEl.textContent = "";
+        scrubEl.append(document.createTextNode(dict.introPart1));
+        const em = document.createElement("em");
+        em.textContent = dict.introEmphasis;
+        scrubEl.append(em);
+        scrubEl.append(document.createTextNode(dict.introPart2));
     }
 
-    const progressBar = document.getElementById("scroll-progress-bar");
     const parallaxImgs = Array.from(document.querySelectorAll(".work-media img"));
     const giantSig = document.querySelector(".giant-signature span");
     let ticking = false;
 
     function updateScroll() {
         ticking = false;
-        const y = window.scrollY;
         const vh = window.innerHeight;
-        const max = Math.max(document.documentElement.scrollHeight - vh, 1);
-
-        if (progressBar) {
-            progressBar.style.width = `${Math.min((y / max) * 100, 100)}%`;
-        }
 
         updateDockSpy();
-
-        if (scrubEl && scrubWords.length > 0) {
-            if (prefersReducedMotion) {
-                scrubWords.forEach((w) => w.classList.add("is-lit"));
-            } else {
-                const r = scrubEl.getBoundingClientRect();
-                const start = vh * 0.86;
-                const end = vh * 0.28;
-                const p = Math.min(Math.max((start - r.top) / (start - end), 0), 1);
-                const lit = Math.floor(p * scrubWords.length);
-                scrubWords.forEach((w, idx) => w.classList.toggle("is-lit", idx <= lit));
-            }
-        }
 
         if (!prefersReducedMotion) {
             parallaxImgs.forEach((img) => {
@@ -651,13 +712,22 @@
     const filterIndicator = filterBar ? filterBar.querySelector(".filter-indicator") : null;
     const filterBtns = document.querySelectorAll(".filter-btn");
     const filterCards = document.querySelectorAll(".work-card, .archive-card");
+    const archiveBand = document.getElementById("archive-band");
+    const workCountReadout = document.getElementById("work-count-readout");
+
+    function updateWorkCount() {
+        if (!workCountReadout) return;
+        const visibleTotal = Array.from(filterCards).filter((c) => !c.classList.contains("is-hidden")).length;
+        const dict = i18n[activeLanguage];
+        const unit = visibleTotal === 1 ? dict.countSingular : dict.countPlural;
+        workCountReadout.textContent = `${String(visibleTotal).padStart(2, "0")} ${unit}`;
+    }
 
     function moveFilterPill(btn) {
         if (!filterBar || !filterIndicator || !btn) return;
-        const barR = filterBar.getBoundingClientRect();
-        const btnR = btn.getBoundingClientRect();
-        filterIndicator.style.width = `${btnR.width}px`;
-        filterIndicator.style.transform = `translateX(${btnR.left - barR.left - 5}px)`;
+        filterIndicator.style.width = `${btn.offsetWidth}px`;
+        filterIndicator.style.height = `${btn.offsetHeight}px`;
+        filterIndicator.style.transform = `translate3d(${btn.offsetLeft}px, ${btn.offsetTop}px, 0)`;
     }
 
     filterBtns.forEach((btn) => {
@@ -667,11 +737,20 @@
             btn.classList.add("is-active");
             moveFilterPill(btn);
 
+            let visibleArchive = 0;
             filterCards.forEach((card) => {
                 const match = f === "all" || card.getAttribute("data-category") === f;
                 card.classList.toggle("is-hidden", !match);
-                if (match) card.classList.add("is-visible");
+                if (match) {
+                    card.classList.add("is-visible");
+                    if (card.classList.contains("archive-card")) visibleArchive += 1;
+                }
             });
+
+            if (archiveBand) {
+                archiveBand.classList.toggle("is-hidden", visibleArchive === 0);
+            }
+            updateWorkCount();
         });
     });
 
@@ -706,6 +785,7 @@
     window.addEventListener("resize", () => {
         const activeFilter = document.querySelector(".filter-btn.is-active");
         if (activeFilter) moveFilterPill(activeFilter);
+        if (window.innerWidth > 860) closeDrawer(false);
         updateDockSpy();
     });
 
@@ -729,71 +809,6 @@
             }
         });
     });
-
-    /* =========================================================
-       Contact Interactive Organic Contour Canvas
-       ========================================================= */
-    function initContactCanvas() {
-        const canvas = document.getElementById("contact-canvas");
-        const section = document.getElementById("contact");
-        if (!canvas || !section || prefersReducedMotion) return;
-        const ctx = canvas.getContext("2d");
-        if (!ctx) return;
-
-        let w = 0;
-        let h = 0;
-        let mx = 0.5;
-        let my = 0.5;
-        let visible = false;
-        let raf = null;
-
-        const resize = () => {
-            w = section.offsetWidth;
-            h = section.offsetHeight;
-            canvas.width = w;
-            canvas.height = h;
-        };
-        resize();
-        window.addEventListener("resize", resize);
-
-        section.addEventListener("mousemove", (e) => {
-            const r = section.getBoundingClientRect();
-            mx = (e.clientX - r.left) / Math.max(r.width, 1);
-            my = (e.clientY - r.top) / Math.max(r.height, 1);
-        }, { passive: true });
-
-        if ("IntersectionObserver" in window) {
-            const obs = new IntersectionObserver((entries) => {
-                visible = entries[0].isIntersecting;
-                if (visible && !raf) raf = window.requestAnimationFrame(draw);
-            }, { threshold: 0.05 });
-            obs.observe(section);
-        }
-
-        function draw(t) {
-            if (!visible) {
-                raf = null;
-                return;
-            }
-            ctx.clearRect(0, 0, w, h);
-            const lines = 6;
-            for (let i = 0; i < lines; i++) {
-                ctx.beginPath();
-                const base = (h / (lines + 1)) * (i + 1);
-                for (let x = 0; x <= w; x += 28) {
-                    const wave = Math.sin(x * 0.004 + t * 0.0008 + i * 0.9) * (28 + my * 22);
-                    const pull = Math.cos(x * 0.002 - mx * 3) * 18;
-                    const y = base + wave + pull;
-                    if (x === 0) ctx.moveTo(x, y);
-                    else ctx.lineTo(x, y);
-                }
-                ctx.strokeStyle = i % 2 === 0 ? "rgba(212, 240, 60, 0.2)" : "rgba(244, 241, 234, 0.14)";
-                ctx.lineWidth = 1.2;
-                ctx.stroke();
-            }
-            raf = window.requestAnimationFrame(draw);
-        }
-    }
 
     /* =========================================================
        Scroll Reveals & Stat Counters
@@ -852,9 +867,10 @@
     }
 
     /* =========================================================
-       Archive Lightbox Modal
+       Archive Lightbox Modal (Filtered Cycling + Focus Trap)
        ========================================================= */
     const modal = document.getElementById("project-modal");
+    const modalDialog = modal ? modal.querySelector(".project-modal-dialog") : null;
     const modalImg = document.getElementById("modal-img");
     const modalTags = document.getElementById("modal-tags");
     const modalYear = document.getElementById("modal-year");
@@ -866,9 +882,17 @@
     const modalBackdrop = modal ? modal.querySelector(".project-modal-backdrop") : null;
     const archiveCards = document.querySelectorAll(".archive-card");
     let currentIdx = 0;
+    let lastModalTrigger = null;
+
+    function getVisibleArchiveIndices() {
+        return Array.from(archiveCards)
+            .filter((card) => !card.classList.contains("is-hidden"))
+            .map((card) => parseInt(card.getAttribute("data-project-index") || "0", 10));
+    }
 
     function renderModal(idx) {
         const list = archiveProjects[activeLanguage];
+        if (!list || list.length === 0) return;
         currentIdx = (idx + list.length) % list.length;
         const p = list[currentIdx];
         if (!p || !modalImg || !modalTags || !modalYear || !modalTitle || !modalDesc) return;
@@ -880,8 +904,17 @@
         modalDesc.textContent = p.desc;
     }
 
-    function openModal(idx) {
+    function stepModal(delta) {
+        const visible = getVisibleArchiveIndices();
+        if (visible.length === 0) return;
+        const pos = visible.indexOf(currentIdx);
+        const nextPos = pos === -1 ? 0 : (pos + delta + visible.length) % visible.length;
+        renderModal(visible[nextPos]);
+    }
+
+    function openModal(idx, triggerEl) {
         if (!modal) return;
+        lastModalTrigger = triggerEl || document.activeElement;
         renderModal(idx);
         modal.classList.add("open");
         modal.setAttribute("aria-hidden", "false");
@@ -893,31 +926,73 @@
         if (!modal || !modal.classList.contains("open")) return;
         modal.classList.remove("open");
         modal.setAttribute("aria-hidden", "true");
-        document.body.classList.remove("no-scroll");
+        if (!mobileDrawer || !mobileDrawer.classList.contains("is-open")) {
+            document.body.classList.remove("no-scroll");
+        }
+        if (lastModalTrigger && typeof lastModalTrigger.focus === "function") {
+            lastModalTrigger.focus();
+            lastModalTrigger = null;
+        }
     }
 
     archiveCards.forEach((card) => {
         const idx = parseInt(card.getAttribute("data-project-index") || "0", 10);
-        card.addEventListener("click", () => openModal(idx));
+        card.addEventListener("click", () => openModal(idx, card));
         card.addEventListener("keydown", (e) => {
             if (e.key === "Enter" || e.key === " ") {
                 e.preventDefault();
-                openModal(idx);
+                openModal(idx, card);
             }
         });
     });
 
     if (modalClose) modalClose.addEventListener("click", closeModal);
     if (modalBackdrop) modalBackdrop.addEventListener("click", closeModal);
-    if (modalPrev) modalPrev.addEventListener("click", () => renderModal(currentIdx - 1));
-    if (modalNext) modalNext.addEventListener("click", () => renderModal(currentIdx + 1));
+    if (modalPrev) modalPrev.addEventListener("click", () => stepModal(-1));
+    if (modalNext) modalNext.addEventListener("click", () => stepModal(1));
 
     document.addEventListener("keydown", (e) => {
         if (e.key === "Escape") {
-            closeModal();
-        } else if (modal && modal.classList.contains("open")) {
-            if (e.key === "ArrowLeft") renderModal(currentIdx - 1);
-            if (e.key === "ArrowRight") renderModal(currentIdx + 1);
+            if (modal && modal.classList.contains("open")) {
+                closeModal();
+            } else if (mobileDrawer && mobileDrawer.classList.contains("is-open")) {
+                closeDrawer(true);
+            }
+            return;
+        }
+
+        if (modal && modal.classList.contains("open")) {
+            if (e.key === "ArrowLeft") {
+                stepModal(-1);
+            } else if (e.key === "ArrowRight") {
+                stepModal(1);
+            } else if (e.key === "Tab") {
+                const focusables = getFocusable(modalDialog);
+                if (focusables.length > 0) {
+                    const first = focusables[0];
+                    const last = focusables[focusables.length - 1];
+                    if (e.shiftKey && document.activeElement === first) {
+                        e.preventDefault();
+                        last.focus();
+                    } else if (!e.shiftKey && document.activeElement === last) {
+                        e.preventDefault();
+                        first.focus();
+                    }
+                }
+            }
+        } else if (mobileDrawer && mobileDrawer.classList.contains("is-open") && e.key === "Tab") {
+            const focusables = getFocusable(mobileDrawer);
+            if (focusables.length > 0) {
+                const first = focusables[0];
+                const last = focusables[focusables.length - 1];
+                if (e.shiftKey && document.activeElement === first) {
+                    e.preventDefault();
+                    last.focus();
+                } else if (!e.shiftKey && document.activeElement === last) {
+                    e.preventDefault();
+                    first.focus();
+                }
+            }
         }
     });
 
@@ -929,9 +1004,8 @@
     }
 
     /* =========================================================
-       Live Lisbon Clock (Top Bar + Contact) & Copy Email
+       Live Lisbon Clock (Contact Strip) & Copy Email
        ========================================================= */
-    const topClock = document.getElementById("top-clock");
     const mainClock = document.getElementById("clock");
 
     function updateClocks() {
@@ -942,7 +1016,6 @@
             const d = new Date();
             str = [d.getHours(), d.getMinutes(), d.getSeconds()].map((v) => String(v).padStart(2, "0")).join(":");
         }
-        if (topClock) topClock.textContent = str;
         if (mainClock) mainClock.textContent = str;
     }
     updateClocks();
@@ -988,12 +1061,19 @@
         document.documentElement.lang = lang;
         localStorage.setItem("site-language", lang);
 
+        if (dict.pageTitle) document.title = dict.pageTitle;
+        const metaDesc = document.querySelector('meta[name="description"]');
+        if (metaDesc && dict.pageDescription) {
+            metaDesc.setAttribute("content", dict.pageDescription);
+        }
+
         document.querySelectorAll("[data-i18n]").forEach((el) => {
             const key = el.getAttribute("data-i18n");
             if (key && dict[key] !== undefined) el.textContent = dict[key];
         });
 
-        buildScrubStatement(lang);
+        renderStatement(lang);
+        updateWorkCount();
 
         archiveCards.forEach((card, i) => {
             const p = archiveProjects[lang][i];
@@ -1005,6 +1085,10 @@
             const desc = card.querySelector("p");
             if (desc) desc.textContent = p.desc;
         });
+
+        if (modal && modal.classList.contains("open")) {
+            renderModal(currentIdx);
+        }
 
         if (modalPrev) modalPrev.textContent = dict.modalPrev;
         if (modalNext) modalNext.textContent = dict.modalNext;
@@ -1031,6 +1115,13 @@
     });
 
     applyLanguage(activeLanguage);
-    initContactCanvas();
     initPreloader();
+
+    if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(() => {
+            const activeF = document.querySelector(".filter-btn.is-active");
+            if (activeF) moveFilterPill(activeF);
+            updateDockSpy();
+        });
+    }
 })();

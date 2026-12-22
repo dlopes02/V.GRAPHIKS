@@ -1,53 +1,24 @@
-# V.GRAPHIKS | Design Que Fala
+# V.GRAPHIKS — Design Studio & AI Consulting
 
-**V.GRAPHIKS** is a premium graphic design studio portfolio built with a focus on high-end aesthetics, smooth interactions, and a "Bauhaus-inspired" design language.
+Static portfolio website for **V.GRAPHIKS**, an independent graphic design studio and AI consulting practice based in Lisbon, Portugal.
 
-SITE - " https://v-graphiks.vercel.app/ "
+Live site: https://v-graphiks.vercel.app/
 
-## 🚀 Overview
-This project showcases a modern, responsive design portfolio for a graphic design studio based in Lisboa, Portugal. It features advanced animations, a custom interaction system, and a clean, geometric visual identity.
+## Stack
 
-## 🛠️ Technologies Used
-- **Frontend Core**: HTML5, Vanilla JavaScript (ES6+)
-- **Styling**: CSS3 (Vanilla CSS with Custom Properties)
-- **Animations**: [GSAP (GreenSock Animation Platform)](https://greensock.com/gsap/) for high-performance scroll and entrance animations.
-- **Smooth Scrolling**: [Lenis](https://github.com/studio-freight/lenis) for a premium, cinematic scrolling experience.
-- **Build Tool**: [Vite](https://vitejs.dev/) for ultra-fast development and optimized production builds.
-- **Fonts**: Google Fonts (Syne & Inter).
+- **HTML5, CSS3, Vanilla JavaScript (ES6+)** — zero build tools, no bundlers, no runtime dependencies.
+- **Typography**: Google Fonts (`Syne`, `Inter`, `JetBrains Mono`).
+- **Palette**: Warm Paper (`#F4F1EA`), Klein Cobalt (`#153CE8`), Deep Carbon (`#101216`), Acid Lime (`#D4F03C`).
 
-## ✨ Key Features
-- **Custom Cursor System**: A smart cursor that reacts to interactive elements (magnetic effect, scaling, and blending modes).
-- **Preloader Animation**: A brand-focused entrance with progress tracking.
-- **Dynamic Reveal Animations**: Character-by-character text splitting and scroll-triggered content reveals.
-- **Interactive Services Section**: Floating image reveal effect that follows the cursor on service hover.
-- **Responsive Design**: Fully optimized for mobile, tablet, and desktop views.
-- **Real-time Clock**: A digital clock synchronized with the user's local time.
-- **Stat Counters**: Animated counting logic for studio metrics.
+## Structure
 
-## 📦 Installation & Setup
+- `index.html`, `style.css`, `script.js` — main landing page, bilingual PT/EN engine, dual Gallery/Index portfolio view, filterable archive lightbox, and accessible mobile navigation.
+- `projects/*.html`, `projects/project.css`, `projects/project.js` — 8 dedicated bilingual case study pages.
+- `public/favicon.svg`, `public/images/` — static brand emblem and project imagery.
 
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/diogoduarte2000/V.GRAPHIKS.git
-   ```
+## Local Preview & Deployment
 
-2. **Install dependencies**:
-   ```bash
-   npm install
-   ```
-
-3. **Run in development mode**:
-   ```bash
-   npm run dev
-   ```
-
-4. **Build for production**:
-   ```bash
-   npm run build
-   ```
-
-## 🎨 Design Philosophy
-Inspired by the **Bauhaus** movement, the site uses a primary color palette (Blue, Red, Yellow) against a cream background (`#fcfaf1`). The layout prioritizes geometric precision and the intersection of "Form and Function".
+Open `index.html` directly or serve the repository root with any static file server. The site deploys directly from the root directory on **GitHub Pages** and **Vercel** with no build step.
 
 ---
-© 2026 v.graphiks — Todos os direitos reservados.
+© 2026 V.GRAPHIKS — All rights reserved.

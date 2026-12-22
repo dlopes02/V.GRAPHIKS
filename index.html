@@ -12,18 +12,24 @@
     <link rel="icon" href="public/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Syne:wght@700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Cobalt Curtain Preloader -->
+    <a href="#top" class="skip-link" data-i18n="skipToContent">Saltar para o conteúdo</a>
+
+    <!-- Studio Entry Preloader -->
     <div id="preloader" class="preloader" aria-hidden="true">
         <div class="preloader-content">
-            <div class="preloader-top">
+            <div class="preloader-brand">
+                <svg class="preloader-v-svg" width="38" height="32" viewBox="0 0 36 30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M24.9 3H32.6C33.7 3 34.4 4.1 33.9 5.1L29.1 14.5H19.4L24.9 3Z" fill="#7FB800"/>
+                    <path d="M19.4 14.5H29.1L22.9 26.7C22.4 27.5 21.6 28 20.6 28H15.4L19.4 14.5Z" fill="#F4F1EA"/>
+                    <path d="M2.1 5.1C1.6 4.1 2.3 3 3.4 3H10.8C11.6 3 12.3 3.5 12.7 4.2L22.9 26.7C22.5 27.5 21.7 28 20.8 28H15.2C14.3 28 13.5 27.5 13.1 26.7L2.1 5.1Z" fill="#153CE8"/>
+                </svg>
                 <span>V.GRAPHIKS</span>
             </div>
-            <div class="preloader-number" id="preloader-count">00</div>
             <div class="preloader-track"><span id="preloader-bar-fill"></span></div>
         </div>
     </div>
@@ -31,14 +37,14 @@
     <!-- Floating Hover Preview (Index Mode & Services) -->
     <div id="float-preview" class="float-preview" aria-hidden="true">
         <img id="float-preview-img" src="public/images/project1.png" alt="">
+        <div id="float-preview-typo" class="float-preview-typo" hidden>
+            <span class="fpt-kicker" id="fpt-kicker">ADVOCACIA EMPRESARIAL</span>
+            <span class="fpt-title" id="fpt-title">LEXORA</span>
+            <span class="fpt-sub" id="fpt-sub">Ao lado de quem faz acontecer.</span>
+        </div>
     </div>
 
-    <!-- Scroll Progress Line -->
-    <div class="scroll-progress" aria-hidden="true">
-        <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
-    </div>
-
-    <!-- Unified Top Navigation Bar (Brand + Central Pill Dock + Clock/Lang) -->
+    <!-- Unified Top Navigation Bar (Brand + Central Pill Dock + Lang/Menu) -->
     <header class="corner-bar" id="navbar">
         <a href="#top" class="corner-brand" aria-label="V.GRAPHIKS — Início">
             <svg class="brand-v-svg" width="28" height="24" viewBox="0 0 36 30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -61,40 +67,58 @@
                 <a href="#about" class="dock-link" data-section="about" data-i18n="navAbout">Sobre</a>
                 <a href="#faq" class="dock-link" data-section="faq" data-i18n="navFaq">FAQ</a>
             </div>
-            <a href="#contact" class="dock-cta magnetic">
+            <a href="#contact" class="dock-cta">
                 <span class="roll-text" data-i18n="navCta">Iniciar projeto</span>
                 <span class="dock-cta-arrow" aria-hidden="true">↗</span>
             </a>
         </nav>
 
         <div class="corner-right">
-            <div class="corner-clock" aria-label="Hora local de Lisboa">
-                <span class="live-dot" aria-hidden="true"></span>
-                <span data-i18n="clockCity">LISBOA</span>
-                <span id="top-clock" class="clock-val">00:00:00</span>
-            </div>
-
             <div class="lang-pill" role="group" aria-label="Idioma">
                 <button type="button" class="lang-btn is-active" data-lang-switch="pt" aria-pressed="true">PT</button>
                 <button type="button" class="lang-btn" data-lang-switch="en" aria-pressed="false">EN</button>
             </div>
+
+            <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer">
+                <span data-i18n="menuLabel">MENU</span>
+                <span class="menu-bars" aria-hidden="true"><span></span><span></span></span>
+            </button>
         </div>
     </header>
 
-    <main id="top">
+    <!-- Accessible Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-nav-label" aria-hidden="true">
+        <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop"></div>
+        <div class="mobile-drawer-panel">
+            <div class="mobile-drawer-head">
+                <span id="drawer-nav-label" class="drawer-kicker" data-i18n="drawerNavLabel">NAVEGAÇÃO</span>
+                <button type="button" id="mobile-drawer-close" class="mobile-drawer-close">
+                    <span data-i18n="menuClose">FECHAR</span>
+                    <span aria-hidden="true">×</span>
+                </button>
+            </div>
+            <nav class="mobile-drawer-nav" aria-label="Navegação mobile">
+                <a href="#top" class="drawer-link" data-i18n="dockHome">Início</a>
+                <a href="#projects" class="drawer-link" data-i18n="navProjects">Trabalhos</a>
+                <a href="#services" class="drawer-link" data-i18n="navServices">Serviços</a>
+                <a href="#about" class="drawer-link" data-i18n="navAbout">Sobre</a>
+                <a href="#faq" class="drawer-link" data-i18n="navFaq">FAQ</a>
+            </nav>
+            <div class="mobile-drawer-foot">
+                <a href="#contact" class="k-btn k-btn-lime drawer-cta">
+                    <span class="k-btn-text"><span data-i18n="navCta">Iniciar projeto</span></span>
+                    <span class="k-btn-disc" aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <main id="top" tabindex="-1">
         <!-- HERO: Full-Viewport Kinetic Graphic Poster -->
         <section class="hero" aria-labelledby="hero-title">
-            <div class="hero-blobs" aria-hidden="true">
-                <span class="h-blob h-blob-cobalt"></span>
-                <span class="h-blob h-blob-lime"></span>
-            </div>
-
             <div class="container hero-shell">
                 <div class="hero-eyebrow-row">
-                    <span class="eyebrow-chip">
-                        <span class="live-dot" aria-hidden="true"></span>
-                        <span data-i18n="heroAvail">Disponível para novos projetos</span>
-                    </span>
+                    <span class="eyebrow-chip" data-i18n="heroAvail">Disponível para novos projetos</span>
                     <span class="eyebrow-meta" data-i18n="heroToplineLeft">ESTÚDIO DE DESIGN &amp; CONSULTORIA DE IA</span>
                 </div>
 
@@ -118,8 +142,20 @@
                 <!-- Asymmetric 3-Column Bottom Strip -->
                 <div class="hero-bottom-grid">
                     <div class="hero-col-kicker">
-                        <span class="mono-cap">00 / FOCUS</span>
-                        <p class="hero-kicker" data-i18n="heroKicker">Branding. Websites. Social Media. Serviços &amp; Consultoria de IA.</p>
+                        <div>
+                            <span class="mono-cap">00 / FOCUS</span>
+                            <p class="hero-kicker" data-i18n="heroKicker">Branding. Websites. Social Media. Serviços &amp; Consultoria de IA.</p>
+                        </div>
+                        <div class="hero-meta-list">
+                            <div class="hero-meta-item">
+                                <span class="hmi-key" data-i18n="heroMetaLocKey">BASE</span>
+                                <span class="hmi-val" data-i18n="heroToplineRight">LISBOA, PORTUGAL</span>
+                            </div>
+                            <div class="hero-meta-item">
+                                <span class="hmi-key" data-i18n="heroMetaScopeKey">ÂMBITO</span>
+                                <span class="hmi-val" data-i18n="heroMetaScopeVal">PORTUGAL &amp; INTERNACIONAL</span>
+                            </div>
+                        </div>
                     </div>
 
                     <div class="hero-col-copy">
@@ -127,11 +163,11 @@
                             Da identidade visual à edição de imagem com IA e automação de workflows. Criamos marcas, websites, virtual staging imobiliário e soluções práticas de Inteligência Artificial.
                         </p>
                         <div class="hero-buttons">
-                            <a href="#projects" class="k-btn k-btn-cobalt magnetic">
+                            <a href="#projects" class="k-btn k-btn-cobalt">
                                 <span class="k-btn-text"><span data-i18n="heroWorkLink">Explorar trabalhos</span></span>
                                 <span class="k-btn-disc" aria-hidden="true">↓</span>
                             </a>
-                            <a href="#contact" class="k-btn k-btn-ink magnetic">
+                            <a href="#contact" class="k-btn k-btn-ink">
                                 <span class="k-btn-text"><span data-i18n="heroContactLink">Falar sobre uma ideia</span></span>
                                 <span class="k-btn-disc" aria-hidden="true">↗</span>
                             </a>
@@ -154,37 +190,23 @@
             </div>
         </section>
 
-        <!-- KLEIN COBALT STATEMENT BAND + OPPOSITE DOUBLE MARQUEE -->
+        <!-- KLEIN COBALT STATEMENT BAND -->
         <section class="cobalt-band" aria-label="Abordagem do estúdio">
-            <div class="double-marquee" aria-hidden="true">
-                <div class="dm-track dm-left">
-                    <span>BRANDING ✦ WEB DESIGN ✦ VIRTUAL STAGING IA ✦ CONSULTORIA DE IA ✦ AUTOMAÇÃO ✦ </span>
-                    <span>BRANDING ✦ WEB DESIGN ✦ VIRTUAL STAGING IA ✦ CONSULTORIA DE IA ✦ AUTOMAÇÃO ✦ </span>
-                </div>
-            </div>
-
             <div class="container cobalt-inner">
                 <div class="cobalt-meta" data-reveal>
                     <span class="lime-chip" data-i18n="introLabel">A FORMA COMO VEMOS</span>
                     <span class="cobalt-sub" data-i18n="introFoot">DESIGN + ESTRATÉGIA + CONSULTORIA DE IA</span>
                 </div>
 
-                <p class="scrub-statement" id="scrub-statement">
+                <p class="scrub-statement" id="scrub-statement" data-reveal>
                     Uma boa ideia merece uma identidade à altura. Moldamos o que torna a tua marca <em>diferente</em> — no papel, no ecrã e com Inteligência Artificial.
                 </p>
 
                 <div class="cobalt-foot" data-reveal>
-                    <a href="#about" class="k-btn k-btn-lime magnetic">
+                    <a href="#about" class="k-btn k-btn-lime">
                         <span class="k-btn-text"><span data-i18n="introLink">Por dentro do estúdio</span></span>
                         <span class="k-btn-disc" aria-hidden="true">↗</span>
                     </a>
-                </div>
-            </div>
-
-            <div class="double-marquee dm-bottom" aria-hidden="true">
-                <div class="dm-track dm-right">
-                    <span>LISBOA ✦ PORTUGAL ✦ DESIGN GRÁFICO ✦ WORKFLOWS IA ✦ IDENTIDADE VISUAL ✦ </span>
-                    <span>LISBOA ✦ PORTUGAL ✦ DESIGN GRÁFICO ✦ WORKFLOWS IA ✦ IDENTIDADE VISUAL ✦ </span>
                 </div>
             </div>
         </section>
@@ -200,9 +222,15 @@
                             <em data-i18n="projectsHeading2">com voz própria.</em>
                         </h2>
                     </div>
-                    <p class="sec-aside" data-i18n="projectsAside">
-                        Identidades, experiências digitais e sistemas de IA. Cada projeto, uma linguagem distinta.
-                    </p>
+                    <div class="sec-head-right">
+                        <div class="sec-meta-strip">
+                            <span data-i18n="projectsMetaCount">08 CASOS · 06 ARQUIVO</span>
+                            <span>2023—2026</span>
+                        </div>
+                        <p class="sec-aside" data-i18n="projectsAside">
+                            Identidades, experiências digitais e sistemas de IA. Cada projeto, uma linguagem distinta.
+                        </p>
+                    </div>
                 </div>
 
                 <!-- Controls Bar: Sliding Filters + Unique Gallery/Index View Switch -->
@@ -216,9 +244,12 @@
                         <button class="filter-btn" type="button" data-filter="illustration" data-i18n="filterIllustration">Ilustração</button>
                     </div>
 
-                    <div class="view-switch" role="group" aria-label="Modo de visualização">
-                        <button type="button" class="view-btn is-active" data-view="gallery" data-i18n="viewGallery">Galeria</button>
-                        <button type="button" class="view-btn" data-view="index" data-i18n="viewIndex">Índice</button>
+                    <div class="work-controls-right">
+                        <span class="work-count-readout" id="work-count-readout">14 projetos</span>
+                        <div class="view-switch" role="group" aria-label="Modo de visualização">
+                            <button type="button" class="view-btn is-active" data-view="gallery" data-i18n="viewGallery">Galeria</button>
+                            <button type="button" class="view-btn" data-view="index" data-i18n="viewIndex">Índice</button>
+                        </div>
                     </div>
                 </div>
 
@@ -330,7 +361,7 @@
                     </a>
 
                     <!-- 6. LEXORA -->
-                    <a class="work-card" href="projects/lexora.html" data-category="digital" data-preview="public/images/project1.png" data-reveal>
+                    <a class="work-card" href="projects/lexora.html" data-category="digital" data-preview-typo="LEXORA" data-preview-kicker="ADVOCACIA EMPRESARIAL" data-preview-sub="Ao lado de quem faz acontecer." data-reveal>
                         <div class="work-media work-media-cobalt">
                             <div class="typo-cover">
                                 <span class="tc-kicker">ADVOCACIA EMPRESARIAL</span>
@@ -398,7 +429,7 @@
                 </div>
 
                 <!-- Local Studio Archive Filmstrip (Modal Lightbox) -->
-                <div class="archive-band" data-reveal>
+                <div class="archive-band" id="archive-band" data-reveal>
                     <div class="archive-head">
                         <span class="sec-badge" data-i18n="archiveLabel">ARQUIVO DE ESTÚDIO (2023–2024)</span>
                     </div>
@@ -548,13 +579,38 @@
         <!-- 03 / ABOUT: Sculptural Cards + Giant Kinetic Numbers -->
         <section id="about" class="about section-pad">
             <div class="container">
-                <div class="sec-head" data-reveal>
+                <div class="sec-head about-sec-head" data-reveal>
                     <div>
                         <span class="sec-badge">03 / <span data-i18n="aboutLabel">SOBRE</span></span>
                         <h2>
                             <span data-i18n="aboutHeading1">Estúdio pequeno.</span>
                             <em data-i18n="aboutHeading2">Ideias com espaço.</em>
                         </h2>
+                    </div>
+                    <div class="about-head-panel">
+                        <div class="about-panel-top">
+                            <div class="sec-meta-strip">
+                                <span data-i18n="aboutMeta1">ESTÚDIO INDEPENDENTE</span>
+                                <span data-i18n="heroToplineRight">LISBOA, PORTUGAL</span>
+                            </div>
+                            <p class="about-panel-desc" data-i18n="aboutAside">
+                                Acompanhamento direto sem intermediários — combinando rigor gráfico, velocidade de execução e soluções reais de IA.
+                            </p>
+                        </div>
+                        <div class="about-pillars">
+                            <div class="about-pillar">
+                                <span class="ap-num">01</span>
+                                <span class="ap-text" data-i18n="aboutPillar1">Direção criativa e identidade com intenção</span>
+                            </div>
+                            <div class="about-pillar">
+                                <span class="ap-num">02</span>
+                                <span class="ap-text" data-i18n="aboutPillar2">Contacto direto com quem desenha e executa</span>
+                            </div>
+                            <div class="about-pillar">
+                                <span class="ap-num">03</span>
+                                <span class="ap-text" data-i18n="aboutPillar3">IA aplicada a resultados reais de negócio</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -652,10 +708,8 @@
             </div>
         </section>
 
-        <!-- CONTACT FINALE: Klein Cobalt + Deep Carbon -->
+        <!-- CONTACT FINALE: Deep Carbon with Cobalt & Lime Accents -->
         <section id="contact" class="contact-finale">
-            <canvas id="contact-canvas" aria-hidden="true"></canvas>
-
             <div class="container contact-shell">
                 <div class="contact-top-strip">
                     <span data-i18n="clockBanner">UMA BOA CONVERSA É O PRIMEIRO PASSO.</span>
@@ -679,21 +733,37 @@
                             <a href="tel:+351933402201" class="direct-pill">+351 933 402 201</a>
                             <button id="copy-email-btn" class="direct-pill copy-pill" type="button" data-email="v.graphikscorp@gmail.com">
                                 <span>v.graphikscorp@gmail.com</span>
-                                <span class="copy-tag" data-i18n="copyLabel">Copiar</span>
+                                <span class="copy-tag" data-i18n="copyLabel" aria-live="polite">Copiar</span>
                             </button>
                         </div>
                     </div>
 
                     <div class="contact-ctas" data-reveal>
-                        <p class="contact-cta-label" data-i18n="contactActionLabel">NOVO PROJETO OU CONSULTORIA DE IA? VAMOS CONVERSAR.</p>
-                        <a id="email-btn" class="k-btn k-btn-lime k-btn-lg magnetic" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=v.graphikscorp@gmail.com" target="_blank" rel="noopener">
-                            <span class="k-btn-text"><span data-i18n="emailBtnText">Falar sobre uma ideia</span></span>
-                            <span class="k-btn-disc" aria-hidden="true">↗</span>
-                        </a>
-                        <a id="whatsapp-btn" class="k-btn k-btn-ghost-light k-btn-lg magnetic" href="https://wa.me/351933402201" target="_blank" rel="noopener">
-                            <span class="k-btn-text"><span data-i18n="whatsappBtnText">Conversar no WhatsApp</span></span>
-                            <span class="k-btn-disc" aria-hidden="true">↗</span>
-                        </a>
+                        <div class="contact-spec-grid">
+                            <div class="contact-spec">
+                                <span class="cs-key" data-i18n="contactSpec1Key">RESPOSTA</span>
+                                <span class="cs-val" data-i18n="contactSpec1Val">&lt; 24h úteis</span>
+                            </div>
+                            <div class="contact-spec">
+                                <span class="cs-key" data-i18n="contactSpec2Key">IDIOMAS</span>
+                                <span class="cs-val">PT / EN</span>
+                            </div>
+                            <div class="contact-spec">
+                                <span class="cs-key" data-i18n="contactSpec3Key">ESTADO</span>
+                                <span class="cs-val cs-val-lime" data-i18n="contactSpec3Val">Disponível</span>
+                            </div>
+                        </div>
+                        <div class="contact-cta-group">
+                            <p class="contact-cta-label" data-i18n="contactActionLabel">NOVO PROJETO OU CONSULTORIA DE IA? VAMOS CONVERSAR.</p>
+                            <a id="email-btn" class="k-btn k-btn-lime k-btn-lg" href="mailto:v.graphikscorp@gmail.com">
+                                <span class="k-btn-text"><span data-i18n="emailBtnText">Falar sobre uma ideia</span></span>
+                                <span class="k-btn-disc" aria-hidden="true">↗</span>
+                            </a>
+                            <a id="whatsapp-btn" class="k-btn k-btn-ghost-light k-btn-lg" href="https://wa.me/351933402201" target="_blank" rel="noopener">
+                                <span class="k-btn-text"><span data-i18n="whatsappBtnText">Conversar no WhatsApp</span></span>
+                                <span class="k-btn-disc" aria-hidden="true">↗</span>
+                            </a>
+                        </div>
                     </div>
                 </div>
 
@@ -703,12 +773,12 @@
                         <a href="https://behance.net/vgraphiks" target="_blank" rel="noopener">Behance ↗</a>
                     </div>
                     <p class="credits" data-i18n="credits">© 2026 V.GRAPHIKS — Todos os direitos reservados</p>
-                    <button id="back-to-top" class="top-pill magnetic" type="button" data-i18n="backToTop">Topo ↑</button>
+                    <button id="back-to-top" class="top-pill" type="button" data-i18n="backToTop">Topo ↑</button>
                 </footer>
             </div>
 
             <div class="giant-signature" aria-hidden="true">
-                <span>V.GRAPHIKS<sup>®</sup></span>
+                <span>V.GRAPHIKS</span>
             </div>
         </section>
     </main>

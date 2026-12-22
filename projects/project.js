@@ -1,7 +1,6 @@
 (function () {
     "use strict";
 
-    const isFile = window.location.protocol === "file:";
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     let lang = localStorage.getItem("site-language") || "pt";
@@ -477,13 +476,6 @@
             }
         });
     });
-
-    const bar = document.getElementById("scroll-progress-bar");
-    window.addEventListener("scroll", () => {
-        if (!bar) return;
-        const max = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
-        bar.style.width = `${Math.min((window.scrollY / max) * 100, 100)}%`;
-    }, { passive: true });
 
     const reveals = document.querySelectorAll("[data-reveal]");
     if ("IntersectionObserver" in window && !prefersReducedMotion) {
