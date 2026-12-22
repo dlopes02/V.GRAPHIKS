@@ -38,9 +38,9 @@
     <div id="float-preview" class="float-preview" aria-hidden="true">
         <img id="float-preview-img" src="public/images/project1.png" alt="">
         <div id="float-preview-typo" class="float-preview-typo" hidden>
-            <span class="fpt-kicker" id="fpt-kicker">ADVOCACIA EMPRESARIAL</span>
+            <span class="fpt-kicker" id="fpt-kicker" data-i18n="lexoraKicker">ADVOCACIA EMPRESARIAL</span>
             <span class="fpt-title" id="fpt-title">LEXORA</span>
-            <span class="fpt-sub" id="fpt-sub">Ao lado de quem faz acontecer.</span>
+            <span class="fpt-sub" id="fpt-sub" data-i18n="lexoraSub">Ao lado de quem faz acontecer.</span>
         </div>
     </div>
 
@@ -237,11 +237,11 @@
                 <div class="work-controls" data-reveal>
                     <div class="filter-bar" role="tablist" aria-label="Filtrar projetos">
                         <span class="filter-indicator" aria-hidden="true"></span>
-                        <button class="filter-btn is-active" type="button" data-filter="all" data-i18n="filterAll">Todos</button>
-                        <button class="filter-btn" type="button" data-filter="branding" data-i18n="filterBranding">Branding</button>
-                        <button class="filter-btn" type="button" data-filter="digital" data-i18n="filterDigital">Web &amp; Digital</button>
-                        <button class="filter-btn" type="button" data-filter="ai" data-i18n="filterAi">IA &amp; Automação</button>
-                        <button class="filter-btn" type="button" data-filter="illustration" data-i18n="filterIllustration">Ilustração</button>
+                        <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-filter="all" data-i18n="filterAll">Todos</button>
+                        <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="branding" data-i18n="filterBranding">Branding</button>
+                        <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="digital" data-i18n="filterDigital">Web &amp; Digital</button>
+                        <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="ai" data-i18n="filterAi">IA &amp; Automação</button>
+                        <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="illustration" data-i18n="filterIllustration">Ilustração</button>
                     </div>
 
                     <div class="work-controls-right">
@@ -344,7 +344,7 @@
                         <div class="work-media">
                             <img src="public/images/cases/forma.webp" alt="FORMA Arquitetura" loading="lazy">
                             <span class="work-num">05</span>
-                            <span class="work-chip">ARQUITETURA / PRECISÃO</span>
+                            <span class="work-chip" data-i18n="formaCoverLabel">ARQUITETURA / PRECISÃO</span>
                         </div>
                         <div class="work-info">
                             <div class="work-tags">
@@ -364,12 +364,12 @@
                     <a class="work-card" href="projects/lexora.html" data-category="digital" data-preview-typo="LEXORA" data-preview-kicker="ADVOCACIA EMPRESARIAL" data-preview-sub="Ao lado de quem faz acontecer." data-reveal>
                         <div class="work-media work-media-cobalt">
                             <div class="typo-cover">
-                                <span class="tc-kicker">ADVOCACIA EMPRESARIAL</span>
+                                <span class="tc-kicker" data-i18n="lexoraKicker">ADVOCACIA EMPRESARIAL</span>
                                 <span class="tc-title">LEXORA</span>
-                                <span class="tc-sub">Ao lado de quem faz acontecer.</span>
+                                <span class="tc-sub" data-i18n="lexoraSub">Ao lado de quem faz acontecer.</span>
                             </div>
                             <span class="work-num">06</span>
-                            <span class="work-chip">DIREÇÃO DIGITAL</span>
+                            <span class="work-chip" data-i18n="lexoraCoverLabel">DIREÇÃO DIGITAL</span>
                         </div>
                         <div class="work-info">
                             <div class="work-tags">
@@ -509,9 +509,9 @@
                             O que podemos construir juntos — do design gráfico à Inteligência Artificial aplicada ao negócio.
                         </p>
                         <div class="svc-tabs" role="tablist" aria-label="Filtrar serviços">
-                            <button type="button" class="svc-tab is-active" data-svc-filter="all" data-i18n="svcTabAll">Todos (08)</button>
-                            <button type="button" class="svc-tab" data-svc-filter="design" data-i18n="svcTabDesign">Design &amp; Marca</button>
-                            <button type="button" class="svc-tab" data-svc-filter="ai" data-i18n="svcTabAi">Inteligência Artificial</button>
+                            <button type="button" class="svc-tab is-active" role="tab" aria-selected="true" data-svc-filter="all" data-i18n="svcTabAll">Todos (08)</button>
+                            <button type="button" class="svc-tab" role="tab" aria-selected="false" data-svc-filter="design" data-i18n="svcTabDesign">Design &amp; Marca</button>
+                            <button type="button" class="svc-tab" role="tab" aria-selected="false" data-svc-filter="ai" data-i18n="svcTabAi">Inteligência Artificial</button>
                         </div>
                     </div>
                 </div>

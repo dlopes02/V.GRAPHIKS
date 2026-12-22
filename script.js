@@ -99,10 +99,14 @@
             kairosTitle: "KAIROS OPS — Consultoria & Automação IA",
             kairosDesc: "Consultoria de IA, formação prática de equipas e workflows inteligentes para reduzir trabalho repetitivo em email, CRM e documentos.",
             kairosProofVal: "Estratégia de IA, capacitação e três workflows ilustrativos.",
+            formaCoverLabel: "ARQUITETURA / PRECISÃO",
             formaTag2: "Conceito Interativo",
             formaTitle: "FORMA — Arquitetura & Construção",
             formaDesc: "Arquitetura e construção de luxo. Direção industrial, fotografia conceptual e precisão material.",
             formaProofVal: "Website e imagética arquitetónica conceptual.",
+            lexoraCoverLabel: "DIREÇÃO DIGITAL",
+            lexoraKicker: "ADVOCACIA EMPRESARIAL",
+            lexoraSub: "Ao lado de quem faz acontecer.",
             lexoraTag2: "Direção Digital",
             lexoraTitle: "LEXORA — Advocacia Empresarial",
             lexoraDesc: "Conceito de website para sociedade de advogados: áreas de prática, abordagem e contacto estruturados para leitura imediata.",
@@ -255,10 +259,14 @@
             kairosTitle: "KAIROS OPS — AI Consulting & Automation",
             kairosDesc: "AI consulting, practical team training and intelligent workflows designed to reduce repetitive work across email, CRM and business documents.",
             kairosProofVal: "AI strategy, team enablement and three illustrative workflows.",
+            formaCoverLabel: "ARCHITECTURE / PRECISION",
             formaTag2: "Interactive Concept",
             formaTitle: "FORMA — Architecture & Construction",
             formaDesc: "Luxury architecture and construction. Industrial direction, conceptual photography, and material precision.",
             formaProofVal: "Website and conceptual architectural imagery.",
+            lexoraCoverLabel: "DIGITAL DIRECTION",
+            lexoraKicker: "CORPORATE LAW",
+            lexoraSub: "Beside those who make it happen.",
             lexoraTag2: "Digital Direction",
             lexoraTitle: "LEXORA — Corporate Law",
             lexoraDesc: "Website concept for a fictional law firm: practice areas, approach, and contact structured for effortless reading.",
@@ -544,14 +552,14 @@
     const reelBar = document.getElementById("reel-bar");
 
     const reelSlides = [
-        { img: resolveImg("public/images/cases/lisboa-living.jpg"), tag: "IA · VIRTUAL STAGING", title: "LISBOA LIVING", isLogo: false },
-        { img: resolveImg("public/images/cases/forest.webp"), tag: "WEBGL · 3D", title: "FOREST", isLogo: false },
-        { img: resolveImg("public/images/cases/kairos-ops.webp"), tag: "IA · WORKFLOWS", title: "KAIROS OPS", isLogo: false },
-        { img: resolveImg("public/images/cases/mussulanda.webp"), tag: "BRANDING · LUANDA", title: "MUSSULANDA", isLogo: true }
+        { img: resolveImg("public/images/cases/lisboa-living.jpg"), tag: { pt: "IA · VIRTUAL STAGING", en: "AI · VIRTUAL STAGING" }, title: "LISBOA LIVING", isLogo: false },
+        { img: resolveImg("public/images/cases/forest.webp"), tag: { pt: "WEBGL · 3D", en: "WEBGL · 3D" }, title: "FOREST", isLogo: false },
+        { img: resolveImg("public/images/cases/kairos-ops.webp"), tag: { pt: "IA · WORKFLOWS", en: "AI · WORKFLOWS" }, title: "KAIROS OPS", isLogo: false },
+        { img: resolveImg("public/images/cases/mussulanda.webp"), tag: { pt: "BRANDING · LUANDA", en: "BRANDING · LUANDA" }, title: "MUSSULANDA", isLogo: true }
     ];
+    let reelSlideIdx = 0;
 
     if (reelImg && reelTag && reelTitle && reelIndex && reelBar && !prefersReducedMotion) {
-        let slideIdx = 0;
         const slideDuration = 3800;
         let slideStart = performance.now();
 
@@ -563,7 +571,7 @@
                 if (reelImg.parentElement) {
                     reelImg.parentElement.classList.toggle("is-logo-slide", Boolean(s.isLogo));
                 }
-                reelTag.textContent = s.tag;
+                reelTag.textContent = s.tag[activeLanguage] || s.tag.pt;
                 reelTitle.textContent = s.title;
                 reelIndex.textContent = `${String(idx + 1).padStart(2, "0")} / 0${reelSlides.length}`;
                 reelImg.classList.remove("is-fade");
@@ -575,9 +583,9 @@
             const pct = Math.min((elapsed / slideDuration) * 100, 100);
             reelBar.style.width = `${pct}%`;
             if (elapsed >= slideDuration) {
-                slideIdx = (slideIdx + 1) % reelSlides.length;
+                reelSlideIdx = (reelSlideIdx + 1) % reelSlides.length;
                 slideStart = now;
-                showSlide(slideIdx);
+                showSlide(reelSlideIdx);
             }
             window.requestAnimationFrame(tickReel);
         };
@@ -733,8 +741,11 @@
     filterBtns.forEach((btn) => {
         btn.addEventListener("click", () => {
             const f = btn.getAttribute("data-filter") || "all";
-            filterBtns.forEach((b) => b.classList.remove("is-active"));
-            btn.classList.add("is-active");
+            filterBtns.forEach((b) => {
+                const isAct = b === btn;
+                b.classList.toggle("is-active", isAct);
+                b.setAttribute("aria-selected", String(isAct));
+            });
             moveFilterPill(btn);
 
             let visibleArchive = 0;
@@ -772,8 +783,11 @@
     svcTabs.forEach((tab) => {
         tab.addEventListener("click", () => {
             const g = tab.getAttribute("data-svc-filter") || "all";
-            svcTabs.forEach((t) => t.classList.remove("is-active"));
-            tab.classList.add("is-active");
+            svcTabs.forEach((t) => {
+                const isAct = t === tab;
+                t.classList.toggle("is-active", isAct);
+                t.setAttribute("aria-selected", String(isAct));
+            });
             svcRibbons.forEach((row) => {
                 const match = g === "all" || row.getAttribute("data-svc-group") === g;
                 row.classList.toggle("is-hidden", !match);
@@ -1071,6 +1085,15 @@
             const key = el.getAttribute("data-i18n");
             if (key && dict[key] !== undefined) el.textContent = dict[key];
         });
+
+        document.querySelectorAll("[data-preview-typo]").forEach((el) => {
+            if (dict.lexoraKicker) el.setAttribute("data-preview-kicker", dict.lexoraKicker);
+            if (dict.lexoraSub) el.setAttribute("data-preview-sub", dict.lexoraSub);
+        });
+
+        if (reelTag && reelSlides[reelSlideIdx]) {
+            reelTag.textContent = reelSlides[reelSlideIdx].tag[lang] || reelSlides[reelSlideIdx].tag.pt;
+        }
 
         renderStatement(lang);
         updateWorkCount();

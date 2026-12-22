@@ -251,10 +251,10 @@
         lexora: {
             num: "06 / 08",
             isTypo: true,
-            typoKicker: "ADVOCACIA EMPRESARIAL",
             typoWord: "LEXORA",
-            typoSub: "Ao lado de quem faz acontecer.",
             pt: {
+                typoKicker: "ADVOCACIA EMPRESARIAL",
+                typoSub: "Ao lado de quem faz acontecer.",
                 tags: ["Conceptual", "Direção Digital", "Web Design"],
                 titleMain: "LEXORA",
                 titleItalic: "Advocacia Empresarial.",
@@ -272,6 +272,8 @@
                 ]
             },
             en: {
+                typoKicker: "CORPORATE LAW",
+                typoSub: "Beside those who make it happen.",
                 tags: ["Conceptual", "Digital Direction", "Web Design"],
                 titleMain: "LEXORA",
                 titleItalic: "Corporate Law.",
@@ -410,9 +412,9 @@
             if (data.isTypo) {
                 showcase.innerHTML = `
                     <div class="case-showcase-typo">
-                        <span class="st-kicker">${data.typoKicker}</span>
+                        <span class="st-kicker">${copy.typoKicker}</span>
                         <span class="st-word">${data.typoWord}</span>
-                        <span class="st-sub">${data.typoSub}</span>
+                        <span class="st-sub">${copy.typoSub}</span>
                     </div>
                 `;
             } else {

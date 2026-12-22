@@ -863,6 +863,10 @@ body.page-ready .poster-line:nth-child(2) {
     padding-left: clamp(0rem, 6vw, 5.5rem);
 }
 
+html[lang="pt"] .poster-line-serif {
+    margin-top: 0.14em;
+}
+
 .cobalt-dot {
     color: var(--cobalt);
 }
