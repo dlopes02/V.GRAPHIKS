@@ -14,7 +14,9 @@ Live site: https://v-graphiks.vercel.app/
 
 - `index.html`, `style.css`, `script.js` — main landing page, bilingual PT/EN engine, dual Gallery/Index portfolio view, filterable archive lightbox, and accessible mobile navigation.
 - `projects/*.html`, `projects/project.css`, `projects/project.js` — 8 dedicated bilingual case study pages.
-- `public/favicon.svg`, `public/images/` — static brand emblem and project imagery.
+- `assets/favicon.svg` — static brand emblem.
+- `assets/images/cases/` — featured case study visuals.
+- `assets/images/archive/` — archive gallery and service preview imagery.
 
 ## Local Preview & Deployment
 

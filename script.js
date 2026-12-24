@@ -4,25 +4,6 @@
     const isFinePointer = window.matchMedia("(pointer: fine)").matches;
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-    function attachImgFallback(img) {
-        if (!img || img.dataset.fbBound) return;
-        img.dataset.fbBound = "1";
-        img.addEventListener("error", () => {
-            const src = img.getAttribute("src") || "";
-            if (src.startsWith("public/images/")) {
-                img.src = "/images/" + src.slice("public/images/".length);
-            } else if (src.startsWith("/images/")) {
-                img.src = "public/images/" + src.slice("/images/".length);
-            }
-        });
-    }
-
-    document.querySelectorAll("img").forEach(attachImgFallback);
-
-    function resolveImg(path) {
-        return path;
-    }
-
     let activeLanguage = localStorage.getItem("site-language") || "pt";
     if (activeLanguage !== "pt" && activeLanguage !== "en") {
         activeLanguage = "pt";
@@ -353,20 +334,20 @@
 
     const archiveProjects = {
         pt: [
-            { tags: ["Branding", "Design Gráfico"], title: "Identidade Bauhaus", desc: "Identidade visual inspirada no movimento Bauhaus, com formas geométricas primárias e tipografia forte.", year: "2024", img: "public/images/project1.png" },
-            { tags: ["Ilustração", "Arte"], title: "Linhas Orgânicas", desc: "Ilustração abstrata com linhas fluidas e paleta terrosa.", year: "2023", img: "public/images/project2.png" },
-            { tags: ["Branding", "Print"], title: "Surfari", desc: "Branding completo para escola de surf — flyers, preçários e identidade visual.", year: "2024", img: "public/images/surf1.png" },
-            { tags: ["UI/UX", "App Design"], title: "The Furnish", desc: "Design de interface para e-commerce de mobiliário com experiência de compra intuitiva.", year: "2024", img: "public/images/app.png" },
-            { tags: ["Web Design", "E-commerce"], title: "Furniture Store", desc: "Web design para loja online de mobiliário com catálogo interativo.", year: "2023", img: "public/images/f1.png" },
-            { tags: ["Logo Design", "Branding"], title: "Surfari — Logótipos", desc: "Conceitos de logótipos para a marca Surfari, explorando formas costeiras.", year: "2024", img: "public/images/surf2.png" }
+            { tags: ["Branding", "Design Gráfico"], title: "Identidade Bauhaus", desc: "Identidade visual inspirada no movimento Bauhaus, com formas geométricas primárias e tipografia forte.", year: "2024", img: "assets/images/archive/project1.png" },
+            { tags: ["Ilustração", "Arte"], title: "Linhas Orgânicas", desc: "Ilustração abstrata com linhas fluidas e paleta terrosa.", year: "2023", img: "assets/images/archive/project2.png" },
+            { tags: ["Branding", "Print"], title: "Surfari", desc: "Branding completo para escola de surf — flyers, preçários e identidade visual.", year: "2024", img: "assets/images/archive/surf1.png" },
+            { tags: ["UI/UX", "App Design"], title: "The Furnish", desc: "Design de interface para e-commerce de mobiliário com experiência de compra intuitiva.", year: "2024", img: "assets/images/archive/app.png" },
+            { tags: ["Web Design", "E-commerce"], title: "Furniture Store", desc: "Web design para loja online de mobiliário com catálogo interativo.", year: "2023", img: "assets/images/archive/f1.png" },
+            { tags: ["Logo Design", "Branding"], title: "Surfari — Logótipos", desc: "Conceitos de logótipos para a marca Surfari, explorando formas costeiras.", year: "2024", img: "assets/images/archive/surf2.png" }
         ],
         en: [
-            { tags: ["Branding", "Graphic Design"], title: "Bauhaus Identity", desc: "A visual identity inspired by the Bauhaus movement, with primary geometric shapes and bold typography.", year: "2024", img: "public/images/project1.png" },
-            { tags: ["Illustration", "Art"], title: "Organic Lines", desc: "Abstract illustration featuring fluid linework and an earthy palette.", year: "2023", img: "public/images/project2.png" },
-            { tags: ["Branding", "Print"], title: "Surfari", desc: "Complete branding for a surf school — flyers, price lists and visual identity.", year: "2024", img: "public/images/surf1.png" },
-            { tags: ["UI/UX", "App Design"], title: "The Furnish", desc: "E-commerce furniture interface design built for an intuitive shopping experience.", year: "2024", img: "public/images/app.png" },
-            { tags: ["Web Design", "E-commerce"], title: "Furniture Store", desc: "Web design for an online furniture store with an interactive catalog.", year: "2023", img: "public/images/f1.png" },
-            { tags: ["Logo Design", "Branding"], title: "Surfari — Logotypes", desc: "Logo concepts for the Surfari brand exploring coastal and marine forms.", year: "2024", img: "public/images/surf2.png" }
+            { tags: ["Branding", "Graphic Design"], title: "Bauhaus Identity", desc: "A visual identity inspired by the Bauhaus movement, with primary geometric shapes and bold typography.", year: "2024", img: "assets/images/archive/project1.png" },
+            { tags: ["Illustration", "Art"], title: "Organic Lines", desc: "Abstract illustration featuring fluid linework and an earthy palette.", year: "2023", img: "assets/images/archive/project2.png" },
+            { tags: ["Branding", "Print"], title: "Surfari", desc: "Complete branding for a surf school — flyers, price lists and visual identity.", year: "2024", img: "assets/images/archive/surf1.png" },
+            { tags: ["UI/UX", "App Design"], title: "The Furnish", desc: "E-commerce furniture interface design built for an intuitive shopping experience.", year: "2024", img: "assets/images/archive/app.png" },
+            { tags: ["Web Design", "E-commerce"], title: "Furniture Store", desc: "Web design for an online furniture store with an interactive catalog.", year: "2023", img: "assets/images/archive/f1.png" },
+            { tags: ["Logo Design", "Branding"], title: "Surfari — Logotypes", desc: "Logo concepts for the Surfari brand exploring coastal and marine forms.", year: "2024", img: "assets/images/archive/surf2.png" }
         ]
     };
 
@@ -552,10 +533,10 @@
     const reelBar = document.getElementById("reel-bar");
 
     const reelSlides = [
-        { img: resolveImg("public/images/cases/lisboa-living.jpg"), tag: { pt: "IA · VIRTUAL STAGING", en: "AI · VIRTUAL STAGING" }, title: "LISBOA LIVING", isLogo: false },
-        { img: resolveImg("public/images/cases/forest.webp"), tag: { pt: "WEBGL · 3D", en: "WEBGL · 3D" }, title: "FOREST", isLogo: false },
-        { img: resolveImg("public/images/cases/kairos-ops.webp"), tag: { pt: "IA · WORKFLOWS", en: "AI · WORKFLOWS" }, title: "KAIROS OPS", isLogo: false },
-        { img: resolveImg("public/images/cases/mussulanda.webp"), tag: { pt: "BRANDING · LUANDA", en: "BRANDING · LUANDA" }, title: "MUSSULANDA", isLogo: true }
+        { img: "assets/images/cases/lisboa-living.jpg", tag: { pt: "IA · VIRTUAL STAGING", en: "AI · VIRTUAL STAGING" }, title: "LISBOA LIVING", isLogo: false },
+        { img: "assets/images/cases/forest.webp", tag: { pt: "WEBGL · 3D", en: "WEBGL · 3D" }, title: "FOREST", isLogo: false },
+        { img: "assets/images/cases/kairos-ops.webp", tag: { pt: "IA · WORKFLOWS", en: "AI · WORKFLOWS" }, title: "KAIROS OPS", isLogo: false },
+        { img: "assets/images/cases/mussulanda.webp", tag: { pt: "BRANDING · LUANDA", en: "BRANDING · LUANDA" }, title: "MUSSULANDA", isLogo: true }
     ];
     let reelSlideIdx = 0;
 
@@ -910,7 +891,7 @@
         currentIdx = (idx + list.length) % list.length;
         const p = list[currentIdx];
         if (!p || !modalImg || !modalTags || !modalYear || !modalTitle || !modalDesc) return;
-        modalImg.src = resolveImg(p.img);
+        modalImg.src = p.img;
         modalImg.alt = p.title;
         modalTags.innerHTML = p.tags.map((t) => `<span>${t}</span>`).join("");
         modalYear.textContent = p.year;

@@ -7,7 +7,7 @@
     if (lang !== "pt" && lang !== "en") lang = "pt";
 
     function resolveCaseImg(file) {
-        return `../public/images/${file}`;
+        return `../assets/images/${file}`;
     }
 
     const order = [
@@ -418,7 +418,7 @@
                     </div>
                 `;
             } else {
-                showcase.innerHTML = `<img src="${resolveCaseImg(data.img)}" alt="${copy.titleMain}" onerror="this.onerror=null;this.src='/images/${data.img}'">`;
+                showcase.innerHTML = `<img src="${resolveCaseImg(data.img)}" alt="${copy.titleMain}">`;
             }
         }
 
