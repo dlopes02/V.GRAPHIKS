@@ -1,6 +1,6 @@
 # V.GRAPHIKS — Estúdio de Design & Consultoria em IA
 
-[![Site Online](https://img.shields.io/badge/Live-v--graphiks.vercel.app-153CE8?style=flat-square&logo=vercel&logoColor=white)](https://v-graphiks.vercel.app/)
+[![Site Online](https://img.shields.io/badge/Live-v--graphiks2.vercel.app-153CE8?style=flat-square&logo=vercel&logoColor=white)](https://v-graphiks2.vercel.app/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](#tecnologias)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](#tecnologias)
 [![JavaScript ES6+](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=101216)](#tecnologias)
@@ -11,7 +11,7 @@ Website de portfólio oficial da **V.GRAPHIKS**, um estúdio independente de **d
 
 Construído em **HTML5, CSS3 e JavaScript puro (ES6+)** — sem frameworks, bundlers nem dependências em runtime — com foco em identidade visual cinética, desempenho imediato, suporte bilingue completo e acessibilidade.
 
-**Site online:** https://v-graphiks.vercel.app/
+**Site online:** https://v-graphiks2.vercel.app/
 
 ---
 
@@ -169,10 +169,8 @@ O projeto está preparado para alojamento estático direto a partir da raiz do r
 
 ## Contacto & Direitos
 
-- **Website**: https://v-graphiks.vercel.app/
+- **Website**: https://v-graphiks2.vercel.app/
 - **Email**: v.graphikscorp@gmail.com
-- **Telefone / WhatsApp**: +351 933 402 201
-- **Localização**: Lisboa, Portugal
 
 ---
 
