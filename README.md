@@ -1,26 +1,39 @@
-# V.GRAPHIKS — Design Studio & AI Consulting
+# V.GRAPHIKS — Estúdio de Design & Consultoria em IA
 
-Static portfolio website for **V.GRAPHIKS**, an independent graphic design studio and AI consulting practice based in Lisbon, Portugal.
+Site de portfólio estático da **V.GRAPHIKS**, um estúdio independente de design gráfico e consultoria em inteligência artificial sediado em Lisboa, Portugal.
 
-Live site: https://v-graphiks.vercel.app/
+Site online: https://v-graphiks.vercel.app/
 
-## Stack
+## Tecnologias
 
-- **HTML5, CSS3, Vanilla JavaScript (ES6+)** — zero build tools, no bundlers, no runtime dependencies.
-- **Typography**: Google Fonts (`Syne`, `Inter`, `JetBrains Mono`).
-- **Palette**: Warm Paper (`#F4F1EA`), Klein Cobalt (`#153CE8`), Deep Carbon (`#101216`), Acid Lime (`#D4F03C`).
+- **HTML5, CSS3, JavaScript (ES6+)** — sem ferramentas de build, bundlers ou dependências em runtime.
+- **Tipografia**: Google Fonts (`Syne`, `Inter`, `JetBrains Mono`).
+- **Paleta de cores**: Warm Paper (`#F4F1EA`), Klein Cobalt (`#153CE8`), Deep Carbon (`#101216`), Acid Lime (`#D4F03C`).
 
-## Structure
+## Estrutura
 
-- `index.html`, `style.css`, `script.js` — main landing page, bilingual PT/EN engine, dual Gallery/Index portfolio view, filterable archive lightbox, and accessible mobile navigation.
-- `projects/*.html`, `projects/project.css`, `projects/project.js` — 8 dedicated bilingual case study pages.
-- `assets/favicon.svg` — static brand emblem.
-- `assets/images/cases/` — featured case study visuals.
-- `assets/images/archive/` — archive gallery and service preview imagery.
+```text
+.
+├── index.html              # Página principal
+├── style.css               # Estilos globais
+├── script.js               # Motor bilingue PT/EN, vista Galeria/Índice, arquivo com lightbox e navegação móvel
+├── projects/
+│   ├── *.html              # 8 páginas dedicadas de casos de estudo (bilingues)
+│   ├── project.css         # Estilos das páginas de projeto
+│   └── project.js          # Interatividade das páginas de projeto
+└── assets/
+    ├── favicon.svg         # Emblema vetorial da marca
+    └── images/
+        ├── cases/          # Imagens dos casos de estudo em destaque
+        └── archive/        # Imagens da galeria de arquivo e pré-visualizações de serviços
+```
 
-## Local Preview & Deployment
+## Pré-visualização Local & Publicação
 
-Open `index.html` directly or serve the repository root with any static file server. The site deploys directly from the root directory on **GitHub Pages** and **Vercel** with no build step.
+Abre o ficheiro `index.html` diretamente no browser ou serve a raiz do repositório com qualquer servidor de ficheiros estáticos.
+
+O site é publicado diretamente a partir da raiz do repositório na **Vercel** e no **GitHub Pages**, sem necessidade de build.
 
 ---
-© 2026 V.GRAPHIKS — All rights reserved.
+
+© 2026 V.GRAPHIKS — Todos os direitos reservados.
