@@ -867,6 +867,13 @@ html[lang="pt"] .poster-line-serif {
     margin-top: 0.14em;
 }
 
+/* "speaks." é mais largo do que "fala." e não quebra: evita empurrar as formas para fora do ecrã */
+@media (min-width: 1041px) {
+    html[lang="en"] .hero-poster-title {
+        font-size: clamp(2.85rem, calc(9.3vw - 6px), 10.2rem);
+    }
+}
+
 .cobalt-dot {
     color: var(--cobalt);
 }
