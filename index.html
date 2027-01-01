@@ -12,7 +12,7 @@
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Inter:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Syne:wght@700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -143,7 +143,7 @@
                 <div class="hero-bottom-grid">
                     <div class="hero-col-kicker">
                         <div>
-                            <span class="mono-cap">00 / FOCUS</span>
+                            <span class="mono-cap" data-i18n="heroFocusCap">00 / FOCO</span>
                             <p class="hero-kicker" data-i18n="heroKicker">Branding. Websites. Social Media. Serviços &amp; Consultoria de IA.</p>
                         </div>
                         <div class="hero-meta-list">
@@ -256,23 +256,20 @@
                 <!-- Featured 8 Case Studies (Local Themed Pages) -->
                 <div class="work-collection view-gallery" id="work-collection">
                     <!-- 1. Mussuluanda Tours -->
-                    <a class="work-card is-tall" href="projects/mussulanda.html" data-category="branding" data-preview="assets/images/cases/mussulanda.webp" data-reveal>
+                    <a class="work-card" href="projects/mussulanda.html" data-category="branding" data-preview="assets/images/cases/mussulanda.webp" data-reveal>
                         <div class="work-media work-media-logo">
                             <img src="assets/images/cases/mussulanda.webp" alt="Logótipo Mussuluanda Tours" loading="lazy">
-                            <span class="work-num">01</span>
-                            <span class="work-chip" data-i18n="mussulandaCoverLabel">IDENTIDADE / LUANDA</span>
                         </div>
                         <div class="work-info">
-                            <div class="work-tags">
-                                <span data-i18n="mussulandaTag1">Cliente real</span>
-                                <span data-i18n="mussulandaTag2">Logótipo</span>
-                            </div>
-                            <h3><span data-i18n="mussulandaTitle">Mussuluanda Tours — Uma marca em movimento</span> <span class="w-arrow">↗</span></h3>
-                            <p data-i18n="mussulandaDesc">Um símbolo para quem vive junto ao mar. Design de logótipo para uma marca de passeios em Luanda.</p>
-                            <div class="work-foot">
-                                <strong data-i18n="mussulandaProofVal">Design de logótipo.</strong>
+                            <div class="work-top">
+                                <div class="work-tags">
+                                    <span data-i18n="mussulandaTag1">Cliente real</span>
+                                    <span data-i18n="mussulandaTag2">Logótipo</span>
+                                </div>
                                 <span class="work-year">2026</span>
                             </div>
+                            <h3><span data-i18n="mussulandaTitle">Mussuluanda Tours — Uma marca em movimento</span>&nbsp;<span class="w-arrow">↗</span></h3>
+                            <p data-i18n="mussulandaDesc">Um símbolo para quem vive junto ao mar. Design de logótipo para uma marca de passeios em Luanda.</p>
                         </div>
                     </a>
 
@@ -280,20 +277,17 @@
                     <a class="work-card" href="projects/forest.html" data-category="digital" data-preview="assets/images/cases/forest.webp" data-reveal>
                         <div class="work-media">
                             <img src="assets/images/cases/forest.webp" alt="FOREST 3D" loading="lazy">
-                            <span class="work-num">02</span>
-                            <span class="work-chip" data-i18n="forestCoverLabel">ARQUITETURA / EXPERIÊNCIA 3D</span>
                         </div>
                         <div class="work-info">
-                            <div class="work-tags">
-                                <span data-i18n="tagConcept">Conceptual</span>
-                                <span data-i18n="forestTag2">WebGL · Arquitetura</span>
-                            </div>
-                            <h3><span data-i18n="forestTitle">FOREST — Arquitetura enraizada</span> <span class="w-arrow">↗</span></h3>
-                            <p data-i18n="forestDesc">Uma floresta interativa, uma casa de madeira modelada em 3D e uma experiência editorial sobre construção consciente.</p>
-                            <div class="work-foot">
-                                <strong data-i18n="forestProofVal">Identidade, website e experiência 3D.</strong>
+                            <div class="work-top">
+                                <div class="work-tags">
+                                    <span data-i18n="tagConcept">Conceptual</span>
+                                    <span data-i18n="forestTag2">WebGL · Arquitetura</span>
+                                </div>
                                 <span class="work-year">2026</span>
                             </div>
+                            <h3><span data-i18n="forestTitle">FOREST — Arquitetura enraizada</span>&nbsp;<span class="w-arrow">↗</span></h3>
+                            <p data-i18n="forestDesc">Uma floresta interativa, uma casa de madeira modelada em 3D e uma experiência editorial sobre construção consciente.</p>
                         </div>
                     </a>
 
@@ -301,41 +295,35 @@
                     <a class="work-card" href="projects/lisboa-living.html" data-category="ai" data-preview="assets/images/cases/lisboa-living.jpg" data-reveal>
                         <div class="work-media">
                             <img src="assets/images/cases/lisboa-living.jpg" alt="LISBOA LIVING Virtual Staging" loading="lazy">
-                            <span class="work-num">03</span>
-                            <span class="work-chip chip-lime" data-i18n="lisboaFoot">VIRTUAL STAGING · IMOBILIÁRIA</span>
                         </div>
                         <div class="work-info">
-                            <div class="work-tags">
-                                <span data-i18n="tagAiProject">Projeto IA</span>
-                                <span data-i18n="lisboaTag2">Edição Imobiliária</span>
-                            </div>
-                            <h3><span data-i18n="lisboaTitle">LISBOA LIVING — Virtual Staging &amp; Luz IA</span> <span class="w-arrow">↗</span></h3>
-                            <p data-i18n="lisboaDesc">Edição de imagem com IA para imobiliárias: transformar divisões vazias e luz plana em anúncios prontos a publicar.</p>
-                            <div class="work-foot">
-                                <strong data-i18n="lisboaProofVal">Pipeline de virtual staging e visualizador Antes/Depois.</strong>
+                            <div class="work-top">
+                                <div class="work-tags">
+                                    <span data-i18n="tagAiProject">Projeto IA</span>
+                                    <span data-i18n="lisboaTag2">Edição Imobiliária</span>
+                                </div>
                                 <span class="work-year">2026</span>
                             </div>
+                            <h3><span data-i18n="lisboaTitle">LISBOA LIVING — Virtual Staging &amp; Luz IA</span>&nbsp;<span class="w-arrow">↗</span></h3>
+                            <p data-i18n="lisboaDesc">Edição de imagem com IA para imobiliárias: transformar divisões vazias e luz plana em anúncios prontos a publicar.</p>
                         </div>
                     </a>
 
                     <!-- 4. KAIROS OPS -->
-                    <a class="work-card is-tall" href="projects/kairos-ops.html" data-category="ai" data-preview="assets/images/cases/kairos-ops.webp" data-reveal>
+                    <a class="work-card" href="projects/kairos-ops.html" data-category="ai" data-preview="assets/images/cases/kairos-ops.webp" data-reveal>
                         <div class="work-media work-media-dark">
                             <img src="assets/images/cases/kairos-ops.webp" alt="KAIROS OPS Consultoria IA" loading="lazy">
-                            <span class="work-num">04</span>
-                            <span class="work-chip chip-lime" data-i18n="kairosEyebrow">CONSULTORIA DE IA &amp; AUTOMAÇÃO</span>
                         </div>
                         <div class="work-info">
-                            <div class="work-tags">
-                                <span data-i18n="tagAiProject">Projeto IA</span>
-                                <span data-i18n="kairosTag2">Empresas &amp; Workflows</span>
-                            </div>
-                            <h3><span data-i18n="kairosTitle">KAIROS OPS — Consultoria &amp; Automação IA</span> <span class="w-arrow">↗</span></h3>
-                            <p data-i18n="kairosDesc">Consultoria de IA, formação prática de equipas e workflows inteligentes para reduzir trabalho repetitivo em email, CRM e documentos.</p>
-                            <div class="work-foot">
-                                <strong data-i18n="kairosProofVal">Estratégia de IA, capacitação e três workflows ilustrativos.</strong>
+                            <div class="work-top">
+                                <div class="work-tags">
+                                    <span data-i18n="tagAiProject">Projeto IA</span>
+                                    <span data-i18n="kairosTag2">Empresas &amp; Workflows</span>
+                                </div>
                                 <span class="work-year">2026</span>
                             </div>
+                            <h3><span data-i18n="kairosTitle">KAIROS OPS — Consultoria &amp; Automação IA</span>&nbsp;<span class="w-arrow">↗</span></h3>
+                            <p data-i18n="kairosDesc">Consultoria de IA, formação prática de equipas e workflows inteligentes para reduzir trabalho repetitivo em email, CRM e documentos.</p>
                         </div>
                     </a>
 
@@ -343,45 +331,39 @@
                     <a class="work-card" href="projects/forma.html" data-category="digital" data-preview="assets/images/cases/forma.webp" data-reveal>
                         <div class="work-media">
                             <img src="assets/images/cases/forma.webp" alt="FORMA Arquitetura" loading="lazy">
-                            <span class="work-num">05</span>
-                            <span class="work-chip" data-i18n="formaCoverLabel">ARQUITETURA / PRECISÃO</span>
                         </div>
                         <div class="work-info">
-                            <div class="work-tags">
-                                <span data-i18n="tagConcept">Conceptual</span>
-                                <span data-i18n="formaTag2">Conceito Interativo</span>
-                            </div>
-                            <h3><span data-i18n="formaTitle">FORMA — Arquitetura &amp; Construção</span> <span class="w-arrow">↗</span></h3>
-                            <p data-i18n="formaDesc">Arquitetura e construção de luxo. Direção industrial, fotografia conceptual e precisão material.</p>
-                            <div class="work-foot">
-                                <strong data-i18n="formaProofVal">Website e imagética arquitetónica conceptual.</strong>
+                            <div class="work-top">
+                                <div class="work-tags">
+                                    <span data-i18n="tagConcept">Conceptual</span>
+                                    <span data-i18n="formaTag2">Conceito Interativo</span>
+                                </div>
                                 <span class="work-year">2026</span>
                             </div>
+                            <h3><span data-i18n="formaTitle">FORMA — Arquitetura &amp; Construção</span>&nbsp;<span class="w-arrow">↗</span></h3>
+                            <p data-i18n="formaDesc">Arquitetura e construção de luxo. Direção industrial, fotografia conceptual e precisão material.</p>
                         </div>
                     </a>
 
                     <!-- 6. LEXORA -->
                     <a class="work-card" href="projects/lexora.html" data-category="digital" data-preview-typo="LEXORA" data-preview-kicker="ADVOCACIA EMPRESARIAL" data-preview-sub="Ao lado de quem faz acontecer." data-reveal>
-                        <div class="work-media work-media-cobalt">
+                        <div class="work-media work-media-lexora">
                             <div class="typo-cover">
                                 <span class="tc-kicker" data-i18n="lexoraKicker">ADVOCACIA EMPRESARIAL</span>
                                 <span class="tc-title">LEXORA</span>
                                 <span class="tc-sub" data-i18n="lexoraSub">Ao lado de quem faz acontecer.</span>
                             </div>
-                            <span class="work-num">06</span>
-                            <span class="work-chip" data-i18n="lexoraCoverLabel">DIREÇÃO DIGITAL</span>
                         </div>
                         <div class="work-info">
-                            <div class="work-tags">
-                                <span data-i18n="tagConcept">Conceptual</span>
-                                <span data-i18n="lexoraTag2">Direção Digital</span>
-                            </div>
-                            <h3><span data-i18n="lexoraTitle">LEXORA — Advocacia Empresarial</span> <span class="w-arrow">↗</span></h3>
-                            <p data-i18n="lexoraDesc">Conceito de website para sociedade de advogados: áreas de prática, abordagem e contacto estruturados para leitura imediata.</p>
-                            <div class="work-foot">
-                                <strong data-i18n="lexoraProofVal">Identidade e website conceptual.</strong>
+                            <div class="work-top">
+                                <div class="work-tags">
+                                    <span data-i18n="tagConcept">Conceptual</span>
+                                    <span data-i18n="lexoraTag2">Direção Digital</span>
+                                </div>
                                 <span class="work-year">2026</span>
                             </div>
+                            <h3><span data-i18n="lexoraTitle">LEXORA — Advocacia Empresarial</span>&nbsp;<span class="w-arrow">↗</span></h3>
+                            <p data-i18n="lexoraDesc">Conceito de website para sociedade de advogados: áreas de prática, abordagem e contacto estruturados para leitura imediata.</p>
                         </div>
                     </a>
 
@@ -389,20 +371,17 @@
                     <a class="work-card" href="projects/volta.html" data-category="branding" data-preview="assets/images/cases/volta.webp" data-reveal>
                         <div class="work-media">
                             <img src="assets/images/cases/volta.webp" alt="VOLTA Lisboa" loading="lazy">
-                            <span class="work-num">07</span>
-                            <span class="work-chip">VOLTA · LISBOA</span>
                         </div>
                         <div class="work-info">
-                            <div class="work-tags">
-                                <span data-i18n="tagConcept">Conceptual</span>
-                                <span data-i18n="voltaTag2">Reservas</span>
-                            </div>
-                            <h3><span data-i18n="voltaTitle">VOLTA — Lisboa ao seu ritmo</span> <span class="w-arrow">↗</span></h3>
-                            <p data-i18n="voltaDesc">Marca de tours privados que transforma as colinas, miradouros e ruas de Lisboa numa experiência leve e luminosa.</p>
-                            <div class="work-foot">
-                                <strong data-i18n="voltaProofVal">Identidade, landing page e ecrã de reservas.</strong>
+                            <div class="work-top">
+                                <div class="work-tags">
+                                    <span data-i18n="tagConcept">Conceptual</span>
+                                    <span data-i18n="voltaTag2">Reservas</span>
+                                </div>
                                 <span class="work-year">2026</span>
                             </div>
+                            <h3><span data-i18n="voltaTitle">VOLTA — Lisboa ao seu ritmo</span>&nbsp;<span class="w-arrow">↗</span></h3>
+                            <p data-i18n="voltaDesc">Marca de tours privados que transforma as colinas, miradouros e ruas de Lisboa numa experiência leve e luminosa.</p>
                         </div>
                     </a>
 
@@ -410,20 +389,17 @@
                     <a class="work-card" href="projects/overseas.html" data-category="digital" data-preview="assets/images/cases/overseas.jpg" data-reveal>
                         <div class="work-media">
                             <img src="assets/images/cases/overseas.jpg" alt="OVERSEAS Global Freight" loading="lazy">
-                            <span class="work-num">08</span>
-                            <span class="work-chip" data-i18n="overseasCoverLabel">MAR / TERRA / AR · 3D INTERATIVO</span>
                         </div>
                         <div class="work-info">
-                            <div class="work-tags">
-                                <span data-i18n="tagConcept">Conceptual</span>
-                                <span data-i18n="overseasTag2">Website · 3D Interativo</span>
-                            </div>
-                            <h3><span data-i18n="overseasTitle">OVERSEAS — Global Freight</span> <span class="w-arrow">↗</span></h3>
-                            <p data-i18n="overseasDesc">Website de logística internacional com modelos 3D interativos, mapa de rotas mundiais e planeamento de cargas.</p>
-                            <div class="work-foot">
-                                <strong data-i18n="overseasProofVal">Identidade, website responsivo, frota 3D e mapa interativo.</strong>
+                            <div class="work-top">
+                                <div class="work-tags">
+                                    <span data-i18n="tagConcept">Conceptual</span>
+                                    <span data-i18n="overseasTag2">Website · 3D Interativo</span>
+                                </div>
                                 <span class="work-year">2026</span>
                             </div>
+                            <h3><span data-i18n="overseasTitle">OVERSEAS — Global Freight</span>&nbsp;<span class="w-arrow">↗</span></h3>
+                            <p data-i18n="overseasDesc">Website de logística internacional com modelos 3D interativos, mapa de rotas mundiais e planeamento de cargas.</p>
                         </div>
                     </a>
                 </div>
@@ -521,56 +497,48 @@
                         <span class="svc-num">01</span>
                         <h3 data-i18n="s1Title">Branding &amp; Identidade</h3>
                         <p data-i18n="s1Desc">Logótipos, cor, tipografia e um sistema visual que funciona em todos os pontos de contacto da tua marca.</p>
-                        <span class="svc-disc" aria-hidden="true">↗</span>
                     </article>
 
-                    <article class="svc-ribbon" data-svc-group="design" data-preview="assets/images/archive/app.png" data-reveal>
+                    <article class="svc-ribbon" data-svc-group="design" data-preview="assets/images/cases/forest.webp" data-reveal>
                         <span class="svc-num">02</span>
                         <h3 data-i18n="s2Title">Web Design</h3>
                         <p data-i18n="s2Desc">Estrutura, interface e desenvolvimento. Websites pensados para apresentar o teu negócio e gerar ação.</p>
-                        <span class="svc-disc" aria-hidden="true">↗</span>
                     </article>
 
                     <article class="svc-ribbon" data-svc-group="design" data-preview="assets/images/archive/surf1.png" data-reveal>
                         <span class="svc-num">03</span>
                         <h3 data-i18n="s3Title">Social Media</h3>
                         <p data-i18n="s3Desc">Direção visual, templates e peças para comunicar com consistência em todos os canais sociais.</p>
-                        <span class="svc-disc" aria-hidden="true">↗</span>
                     </article>
 
                     <article class="svc-ribbon" data-svc-group="design" data-preview="assets/images/archive/project2.png" data-reveal>
                         <span class="svc-num">04</span>
                         <h3 data-i18n="s4Title">Design Gráfico</h3>
                         <p data-i18n="s4Desc">De cartões de visita a cartazes. Materiais impressos e digitais executados com o mesmo rigor formal.</p>
-                        <span class="svc-disc" aria-hidden="true">↗</span>
                     </article>
 
                     <article class="svc-ribbon" data-svc-group="ai" data-preview="assets/images/cases/lisboa-living.jpg" data-reveal>
                         <span class="svc-num">05</span>
                         <h3 data-i18n="s5Title">Edição de Imagem com IA</h3>
                         <p data-i18n="s5Desc">Edição de imagem com IA para imobiliárias e marcas: virtual staging, remoção de objetos, melhoria de luz natural e limpeza de fachadas.</p>
-                        <span class="svc-disc" aria-hidden="true">↗</span>
                     </article>
 
                     <article class="svc-ribbon" data-svc-group="ai" data-preview="assets/images/cases/forma.webp" data-reveal>
                         <span class="svc-num">06</span>
                         <h3 data-i18n="s6Title">Visuais &amp; Mockups com IA</h3>
                         <p data-i18n="s6Desc">Ambientes de produto, variações de campanha e adaptação visual rápida para redes sociais, fiel à identidade da marca.</p>
-                        <span class="svc-disc" aria-hidden="true">↗</span>
                     </article>
 
                     <article class="svc-ribbon" data-svc-group="ai" data-preview="assets/images/cases/kairos-ops.webp" data-reveal>
                         <span class="svc-num">07</span>
                         <h3 data-i18n="s7Title">Formação &amp; Estratégia de IA</h3>
                         <p data-i18n="s7Desc">Ensinamos empresas a usar IA no dia a dia: workshops por departamento, bibliotecas de prompts, governança de dados e ferramentas certas.</p>
-                        <span class="svc-disc" aria-hidden="true">↗</span>
                     </article>
 
-                    <article class="svc-ribbon" data-svc-group="ai" data-preview="assets/images/archive/f2.png" data-reveal>
+                    <article class="svc-ribbon" data-svc-group="ai" data-preview="assets/images/cases/kairos-ops.webp" data-reveal>
                         <span class="svc-num">08</span>
                         <h3 data-i18n="s8Title">Workflows &amp; Agentes de IA</h3>
                         <p data-i18n="s8Desc">Workflows automatizados ligados a WhatsApp, email, CRM, propostas e documentos para poupar horas todas as semanas.</p>
-                        <span class="svc-disc" aria-hidden="true">↗</span>
                     </article>
                 </div>
             </div>
