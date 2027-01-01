@@ -870,13 +870,6 @@ html[lang="pt"] .poster-line-serif {
     margin-top: 0.14em;
 }
 
-/* "speaks." é mais largo do que "fala." e não quebra: evita empurrar as formas para fora do ecrã */
-@media (min-width: 1041px) {
-    html[lang="en"] .hero-poster-title {
-        font-size: clamp(2.85rem, calc(9.3vw - 6px), 10.2rem);
-    }
-}
-
 .cobalt-dot {
     color: var(--cobalt);
 }
@@ -1030,6 +1023,41 @@ html[lang="pt"] .poster-line-serif {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem;
+}
+
+/* Desktop: título em duas linhas e formas limitadas pela altura, para os botões ficarem visíveis sem scroll */
+@media (min-width: 1041px) {
+    .hero-poster-title {
+        font-size: clamp(2.85rem, 8.4vw, 10.2rem);
+        white-space: nowrap;
+    }
+
+    /* "that speaks." é mais largo do que "que fala." */
+    html[lang="en"] .hero-poster-title {
+        font-size: clamp(2.85rem, 6vw, 10.2rem);
+    }
+
+    .poster-line-serif {
+        padding-left: clamp(0rem, 2.5vw, 3rem);
+    }
+
+    .hero-sculpture {
+        width: clamp(280px, min(34vw, 47vh), 460px);
+        height: clamp(225px, min(28vw, 38vh), 370px);
+    }
+
+    .hero-poster-wrap {
+        margin-bottom: clamp(1.5rem, 4vh, 4rem);
+    }
+
+    .hero-bottom-grid {
+        grid-template-columns: 0.78fr 1.5fr 0.8fr;
+        padding-top: 1.5rem;
+    }
+
+    .hero-col-copy {
+        justify-content: flex-start;
+    }
 }
 
 /* Live Interactive Showreel Mini-Card */
