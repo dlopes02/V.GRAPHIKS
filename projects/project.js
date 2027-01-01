@@ -36,7 +36,11 @@
             prevLabel: "← Projeto Anterior",
             nextLabel: "Próximo Projeto →",
             ctaPrompt: "Tens um projeto semelhante em mente?",
-            ctaBtn: "Falar sobre uma ideia"
+            ctaBtn: "Falar sobre uma ideia",
+            compareBefore: "Antes",
+            compareAfter: "Depois",
+            compareAria: "Comparar antes e depois",
+            compareNote: "Demonstração: a sala vazia foi recriada digitalmente a partir da imagem final."
         },
         en: {
             back: "← Back to Work",
@@ -52,7 +56,11 @@
             prevLabel: "← Previous Project",
             nextLabel: "Next Project →",
             ctaPrompt: "Have a similar project in mind?",
-            ctaBtn: "Talk about an idea"
+            ctaBtn: "Talk about an idea",
+            compareBefore: "Before",
+            compareAfter: "After",
+            compareAria: "Compare before and after",
+            compareNote: "Demo: the empty room was digitally recreated from the final image."
         }
     };
 
@@ -137,6 +145,7 @@
         "lisboa-living": {
             num: "03 / 08",
             img: "cases/lisboa-living.jpg",
+            imgBefore: "cases/lisboa-living-antes.webp",
             pt: {
                 tags: ["Projeto IA", "Virtual Staging", "Imobiliária"],
                 titleMain: "LISBOA LIVING",
@@ -375,6 +384,30 @@
     const prevSlug = order[(idx - 1 + order.length) % order.length];
     const nextSlug = order[(idx + 1) % order.length];
 
+    let comparePos = 50;
+
+    function bindCompare(box) {
+        const range = box.querySelector(".compare-range");
+        const setPos = (value) => {
+            comparePos = Math.round(Math.min(100, Math.max(0, value)));
+            range.value = comparePos;
+            box.style.setProperty("--pos", `${comparePos}%`);
+        };
+        const fromPointer = (e) => {
+            const r = box.getBoundingClientRect();
+            setPos(((e.clientX - r.left) / r.width) * 100);
+        };
+        box.addEventListener("pointerdown", (e) => {
+            if (e.button !== 0) return;
+            box.setPointerCapture(e.pointerId);
+            fromPointer(e);
+        });
+        box.addEventListener("pointermove", (e) => {
+            if (box.hasPointerCapture(e.pointerId)) fromPointer(e);
+        });
+        range.addEventListener("input", () => setPos(Number(range.value)));
+    }
+
     function render() {
         const copy = data[lang];
         const ui = uiText[lang];
@@ -417,6 +450,19 @@
                         <span class="st-sub">${copy.typoSub}</span>
                     </div>
                 `;
+            } else if (data.imgBefore) {
+                showcase.innerHTML = `
+                    <div class="compare" style="--pos:${comparePos}%">
+                        <img src="${resolveCaseImg(data.img)}" alt="${copy.titleMain} — ${ui.compareAfter}" draggable="false">
+                        <img class="compare-before" src="${resolveCaseImg(data.imgBefore)}" alt="${copy.titleMain} — ${ui.compareBefore}" draggable="false">
+                        <span class="compare-label compare-label-before" aria-hidden="true">${ui.compareBefore}</span>
+                        <span class="compare-label compare-label-after" aria-hidden="true">${ui.compareAfter}</span>
+                        <input type="range" class="compare-range" min="0" max="100" value="${comparePos}" aria-label="${ui.compareAria}">
+                        <span class="compare-handle" aria-hidden="true"><i>↔</i></span>
+                    </div>
+                    <p class="compare-note">${ui.compareNote}</p>
+                `;
+                bindCompare(showcase.querySelector(".compare"));
             } else {
                 showcase.innerHTML = `<img src="${resolveCaseImg(data.img)}" alt="${copy.titleMain}">`;
             }

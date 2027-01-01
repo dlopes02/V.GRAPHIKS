@@ -302,6 +302,103 @@ img {
     object-fit: cover;
 }
 
+/* Comparador Antes/Depois */
+.compare {
+    position: relative;
+    cursor: ew-resize;
+    touch-action: pan-y;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.compare img {
+    display: block;
+}
+
+.compare .compare-before {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    max-height: none;
+    aspect-ratio: auto;
+    clip-path: inset(0 calc(100% - var(--pos)) 0 0);
+}
+
+.compare-label {
+    position: absolute;
+    top: 1rem;
+    padding: 0.45rem 0.8rem;
+    border-radius: var(--r-pill);
+    background: var(--carbon);
+    color: #fff;
+    font-family: var(--font-mono);
+    font-size: var(--fs-label);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    pointer-events: none;
+}
+
+.compare-label-before {
+    left: 1rem;
+}
+
+.compare-label-after {
+    right: 1rem;
+    background: var(--lime);
+    color: var(--carbon);
+}
+
+.compare-range {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.compare-handle {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: var(--pos);
+    width: 2px;
+    margin-left: -1px;
+    background: #fff;
+    box-shadow: 0 0 12px rgba(16, 18, 22, 0.35);
+    pointer-events: none;
+}
+
+.compare-handle i {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #fff;
+    color: var(--carbon);
+    font-style: normal;
+    font-size: 1.25rem;
+    transform: translate(-50%, -50%);
+}
+
+.compare-range:focus-visible + .compare-handle i {
+    outline: 3px solid var(--cobalt);
+    outline-offset: 3px;
+}
+
+.compare-note {
+    margin: 0;
+    padding: 0.85rem 1.15rem;
+    background: var(--carbon);
+    color: rgba(255, 255, 255, 0.78);
+    font-size: var(--fs-ui);
+}
+
 /* O elétrico é um recorte transparente: fundo claro e imagem inteira */
 [data-project="volta"] .case-showcase {
     background: var(--paper-soft);
