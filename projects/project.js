@@ -63,36 +63,36 @@
             isLogo: true,
             pt: {
                 tags: ["Cliente real", "Logótipo", "Identidade"],
-                titleMain: "Mussulanda",
+                titleMain: "Mussuluanda Tours",
                 titleItalic: "Uma marca em movimento.",
-                lead: "Um símbolo criado para quem vive junto ao mar. Design de logótipo e base identitária para uma marca de passeios e experiências costeiras em Luanda.",
-                client: "Mussulanda (Luanda)",
+                lead: "Um leme, o mar e um nome que junta dois lugares. Design de logótipo para a Mussuluanda Tours, uma marca de passeios em Luanda.",
+                client: "Mussuluanda Tours (Luanda)",
                 year: "2026",
                 scope: "Logotipia · Direção Visual",
-                deliverable: "Design de logótipo e sistema de assinatura.",
-                challenge: "A marca precisava de um símbolo imediatamente reconhecível que evocasse a energia atlântica da Ilha do Mussulo sem cair em clichés turísticos genéricos, funcionando desde redes sociais a estampagem em embarcações e merchandising.",
-                solution: "Desenhámos uma marca geométrica fluida inspirada no movimento das ondas e na silhueta costeira, equilibrando contraste forte e legibilidade imediata em qualquer escala — do ícone digital ao suporte físico.",
+                deliverable: "Design de logótipo e assinatura.",
+                challenge: "Dar a uma marca de passeios um símbolo que fale do mar à primeira vista e transmita confiança. O nome também pedia atenção: é comprido e junta dois lugares, Mussulo e Luanda, que deviam ler-se com clareza.",
+                solution: "O leme de um navio é o centro do símbolo: representa quem conduz a viagem. Dois arcos em tons de azul envolvem-no e trazem o mar. O nome sai de dentro do leme e muda de preto para vermelho-escuro em “Luanda”, separando as duas palavras sem as partir.",
                 highlights: [
-                    { title: "Símbolo Versátil", desc: "Construído em grelha modular para escalar com nitidez de favicon a sinalética náutica." },
-                    { title: "Caráter Costeiro", desc: "Traço dinâmico que transmite ritmo, proximidade ao oceano e identidade própria." },
-                    { title: "Aplicação Real", desc: "Preparado para redes sociais, fardamento, bandeiras e materiais impressos." }
+                    { title: "O Leme", desc: "Símbolo náutico direto, ligado à ideia de conduzir cada passeio em segurança." },
+                    { title: "Duas Palavras, Duas Cores", desc: "Preto para “Mussu”, vermelho-escuro para “Luanda”: o nome lê-se de uma vez e percebe-se a origem." },
+                    { title: "Assinatura", desc: "“Do mar ao destino, com confiança”, em itálico serifado, contrasta com as letras arredondadas do nome." }
                 ]
             },
             en: {
                 tags: ["Real client", "Logo", "Identity"],
-                titleMain: "Mussulanda",
+                titleMain: "Mussuluanda Tours",
                 titleItalic: "A brand in motion.",
-                lead: "A symbol crafted for those who live by the sea. Logo design and identity foundation for a coastal tour brand in Luanda.",
-                client: "Mussulanda (Luanda)",
+                lead: "A ship's wheel, the sea, and a name that joins two places. Logo design for Mussuluanda Tours, a tour brand in Luanda.",
+                client: "Mussuluanda Tours (Luanda)",
                 year: "2026",
                 scope: "Logotype · Visual Direction",
-                deliverable: "Logo design and signature system.",
-                challenge: "The brand needed an unmistakable symbol capturing the Atlantic energy of Mussulo without generic tourism clichés, working seamlessly from social media avatars to boats and merchandise.",
-                solution: "We crafted a fluid geometric mark inspired by coastal motion and ocean lines, balancing strong contrast with instant legibility across every physical and digital touchpoint.",
+                deliverable: "Logo design and tagline lockup.",
+                challenge: "Give a tour brand a symbol that speaks of the sea at first glance and conveys trust. The name needed care too: it is long and joins two places, Mussulo and Luanda, which both had to read clearly.",
+                solution: "A ship's wheel sits at the heart of the symbol, standing for whoever steers the journey. Two arcs in shades of blue wrap around it and bring in the sea. The name emerges from inside the wheel and shifts from black to dark red at “Luanda”, telling the two words apart without splitting them.",
                 highlights: [
-                    { title: "Versatile Mark", desc: "Built on a modular grid to scale sharply from favicon to marine signage." },
-                    { title: "Coastal Character", desc: "Dynamic geometry conveying rhythm, ocean proximity, and distinctive presence." },
-                    { title: "Real-World Ready", desc: "Engineered for social channels, apparel, flags, and print collateral." }
+                    { title: "The Wheel", desc: "A direct nautical symbol, tied to the idea of steering every trip safely." },
+                    { title: "Two Words, Two Colors", desc: "Black for “Mussu”, dark red for “Luanda”: the name reads as one and its origin stays clear." },
+                    { title: "Tagline", desc: "“Do mar ao destino, com confiança” (from sea to destination, with confidence) is set in a serif italic that contrasts with the name's rounded letters." }
                 ]
             }
         },

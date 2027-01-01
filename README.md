@@ -53,7 +53,7 @@ O site inclui **8 páginas dedicadas de casos de estudo** em `projects/`, todas 
 
 | # | Projeto | Disciplinas | Tipo | Ficheiro |
 | :-: | :--- | :--- | :--- | :--- |
-| `01` | **Mussulanda** — *Uma marca em movimento* | Logotipia · Direção Visual | Cliente real | [`projects/mussulanda.html`](projects/mussulanda.html) |
+| `01` | **Mussuluanda Tours** — *Uma marca em movimento* | Logotipia · Direção Visual | Cliente real | [`projects/mussulanda.html`](projects/mussulanda.html) |
 | `02` | **FOREST** — *Arquitetura enraizada* | Identidade · Web Design · 3D (WebGL) | Conceptual | [`projects/forest.html`](projects/forest.html) |
 | `03` | **LISBOA LIVING** — *Virtual Staging & Luz IA* | Edição IA · Virtual Staging · Imobiliária | Projeto IA | [`projects/lisboa-living.html`](projects/lisboa-living.html) |
 | `04` | **KAIROS OPS** — *Consultoria & Automação IA* | Consultoria IA · Formação · Workflows | Projeto IA | [`projects/kairos-ops.html`](projects/kairos-ops.html) |
@@ -114,7 +114,7 @@ V.GRAPHIKS/
 ├── projects/
 │   ├── project.css             # Estilos partilhados das páginas de casos de estudo
 │   ├── project.js              # Conteúdo bilingue e renderização dinâmica dos 8 casos de estudo
-│   ├── mussulanda.html         # Caso de estudo 01 — Mussulanda
+│   ├── mussulanda.html         # Caso de estudo 01 — Mussuluanda Tours
 │   ├── forest.html             # Caso de estudo 02 — FOREST
 │   ├── lisboa-living.html      # Caso de estudo 03 — LISBOA LIVING
 │   ├── kairos-ops.html         # Caso de estudo 04 — KAIROS OPS

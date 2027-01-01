@@ -62,7 +62,7 @@
             mussulandaCoverLabel: "IDENTIDADE / LUANDA",
             mussulandaTag1: "Cliente real",
             mussulandaTag2: "Logótipo",
-            mussulandaTitle: "Mussulanda — Uma marca em movimento",
+            mussulandaTitle: "Mussuluanda Tours — Uma marca em movimento",
             mussulandaDesc: "Um símbolo para quem vive junto ao mar. Design de logótipo para uma marca de passeios em Luanda.",
             mussulandaProofVal: "Design de logótipo.",
             forestCoverLabel: "ARQUITETURA / EXPERIÊNCIA 3D",
@@ -222,7 +222,7 @@
             mussulandaCoverLabel: "IDENTITY / LUANDA",
             mussulandaTag1: "Real client",
             mussulandaTag2: "Logo",
-            mussulandaTitle: "Mussulanda — A brand in motion",
+            mussulandaTitle: "Mussuluanda Tours — A brand in motion",
             mussulandaDesc: "A symbol for those who live by the sea. Logo design for a tour brand in Luanda.",
             mussulandaProofVal: "Logo design.",
             forestCoverLabel: "ARCHITECTURE / 3D EXPERIENCE",
@@ -536,7 +536,7 @@
         { img: "assets/images/cases/lisboa-living.jpg", tag: { pt: "IA · VIRTUAL STAGING", en: "AI · VIRTUAL STAGING" }, title: "LISBOA LIVING", isLogo: false },
         { img: "assets/images/cases/forest.webp", tag: { pt: "WEBGL · 3D", en: "WEBGL · 3D" }, title: "FOREST", isLogo: false },
         { img: "assets/images/cases/kairos-ops.webp", tag: { pt: "IA · WORKFLOWS", en: "AI · WORKFLOWS" }, title: "KAIROS OPS", isLogo: false },
-        { img: "assets/images/cases/mussulanda.webp", tag: { pt: "BRANDING · LUANDA", en: "BRANDING · LUANDA" }, title: "MUSSULANDA", isLogo: true }
+        { img: "assets/images/cases/mussulanda.webp", tag: { pt: "BRANDING · LUANDA", en: "BRANDING · LUANDA" }, title: "MUSSULUANDA TOURS", isLogo: true }
     ];
     let reelSlideIdx = 0;
 
