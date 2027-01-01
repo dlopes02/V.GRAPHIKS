@@ -306,20 +306,20 @@
 
     const archiveProjects = {
         pt: [
-            { tags: ["Branding", "Design Gráfico"], title: "Identidade Bauhaus", desc: "Identidade visual inspirada no movimento Bauhaus, com formas geométricas primárias e tipografia forte.", year: "2024", img: "assets/images/archive/project1.png" },
-            { tags: ["Ilustração", "Arte"], title: "Linhas Orgânicas", desc: "Ilustração abstrata com linhas fluidas e paleta terrosa.", year: "2023", img: "assets/images/archive/project2.png" },
-            { tags: ["Branding", "Print"], title: "Surfari", desc: "Branding completo para escola de surf — flyers, preçários e identidade visual.", year: "2024", img: "assets/images/archive/surf1.png" },
-            { tags: ["UI/UX", "App Design"], title: "The Furnish", desc: "Design de interface para e-commerce de mobiliário com experiência de compra intuitiva.", year: "2024", img: "assets/images/archive/app.png" },
-            { tags: ["Web Design", "E-commerce"], title: "Furniture Store", desc: "Web design para loja online de mobiliário com catálogo interativo.", year: "2023", img: "assets/images/archive/f1.png" },
-            { tags: ["Logo Design", "Branding"], title: "Surfari — Logótipos", desc: "Conceitos de logótipos para a marca Surfari, explorando formas costeiras.", year: "2024", img: "assets/images/archive/surf2.png" }
+            { tags: ["Branding", "Design Gráfico"], title: "Identidade Bauhaus", desc: "Identidade visual inspirada no movimento Bauhaus, com formas geométricas primárias e tipografia forte.", year: "2024", img: "assets/images/archive/project1.webp" },
+            { tags: ["Ilustração", "Arte"], title: "Linhas Orgânicas", desc: "Ilustração abstrata com linhas fluidas e paleta terrosa.", year: "2023", img: "assets/images/archive/project2.webp" },
+            { tags: ["Branding", "Print"], title: "Surfari", desc: "Branding completo para escola de surf — flyers, preçários e identidade visual.", year: "2024", img: "assets/images/archive/surf1.webp" },
+            { tags: ["UI/UX", "App Design"], title: "The Furnish", desc: "Design de interface para e-commerce de mobiliário com experiência de compra intuitiva.", year: "2024", img: "assets/images/archive/app.webp" },
+            { tags: ["Web Design", "E-commerce"], title: "Furniture Store", desc: "Web design para loja online de mobiliário com catálogo interativo.", year: "2023", img: "assets/images/archive/f1.webp" },
+            { tags: ["Logo Design", "Branding"], title: "Surfari — Logótipos", desc: "Conceitos de logótipos para a marca Surfari, explorando formas costeiras.", year: "2024", img: "assets/images/archive/surf2.webp" }
         ],
         en: [
-            { tags: ["Branding", "Graphic Design"], title: "Bauhaus Identity", desc: "A visual identity inspired by the Bauhaus movement, with primary geometric shapes and bold typography.", year: "2024", img: "assets/images/archive/project1.png" },
-            { tags: ["Illustration", "Art"], title: "Organic Lines", desc: "Abstract illustration featuring fluid linework and an earthy palette.", year: "2023", img: "assets/images/archive/project2.png" },
-            { tags: ["Branding", "Print"], title: "Surfari", desc: "Complete branding for a surf school — flyers, price lists and visual identity.", year: "2024", img: "assets/images/archive/surf1.png" },
-            { tags: ["UI/UX", "App Design"], title: "The Furnish", desc: "E-commerce furniture interface design built for an intuitive shopping experience.", year: "2024", img: "assets/images/archive/app.png" },
-            { tags: ["Web Design", "E-commerce"], title: "Furniture Store", desc: "Web design for an online furniture store with an interactive catalog.", year: "2023", img: "assets/images/archive/f1.png" },
-            { tags: ["Logo Design", "Branding"], title: "Surfari — Logotypes", desc: "Logo concepts for the Surfari brand exploring coastal and marine forms.", year: "2024", img: "assets/images/archive/surf2.png" }
+            { tags: ["Branding", "Graphic Design"], title: "Bauhaus Identity", desc: "A visual identity inspired by the Bauhaus movement, with primary geometric shapes and bold typography.", year: "2024", img: "assets/images/archive/project1.webp" },
+            { tags: ["Illustration", "Art"], title: "Organic Lines", desc: "Abstract illustration featuring fluid linework and an earthy palette.", year: "2023", img: "assets/images/archive/project2.webp" },
+            { tags: ["Branding", "Print"], title: "Surfari", desc: "Complete branding for a surf school — flyers, price lists and visual identity.", year: "2024", img: "assets/images/archive/surf1.webp" },
+            { tags: ["UI/UX", "App Design"], title: "The Furnish", desc: "E-commerce furniture interface design built for an intuitive shopping experience.", year: "2024", img: "assets/images/archive/app.webp" },
+            { tags: ["Web Design", "E-commerce"], title: "Furniture Store", desc: "Web design for an online furniture store with an interactive catalog.", year: "2023", img: "assets/images/archive/f1.webp" },
+            { tags: ["Logo Design", "Branding"], title: "Surfari — Logotypes", desc: "Logo concepts for the Surfari brand exploring coastal and marine forms.", year: "2024", img: "assets/images/archive/surf2.webp" }
         ]
     };
 

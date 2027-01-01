@@ -43,7 +43,7 @@ Construído em **HTML5, CSS3 e JavaScript puro (ES6+)** — sem frameworks, bund
 - **Navegação por Teclado & Focus Trap**: *skip-link* para o conteúdo principal, *focus trap* completo no *drawer* móvel e na *lightbox* (`Tab`, `Shift+Tab`, `Esc`, `←`, `→`), com restauro de foco ao fechar.
 - **Semântica ARIA**: gestão explícita de `aria-modal`, `aria-hidden`, `aria-expanded`, `aria-selected` e `aria-pressed`.
 - **Preferência de Movimento**: deteção de `prefers-reduced-motion` que desativa *preloader*, *parallax*, pré-visualizações flutuantes e animações de *scroll*.
-- **Zero Overhead**: carregamento imediato sem etapas de compilação, imagens otimizadas (`.webp` / `.jpg` / `.png`) e emblema vetorial (`assets/favicon.svg`).
+- **Zero Overhead**: carregamento imediato sem etapas de compilação, imagens otimizadas (`.webp` / `.jpg`) e emblema vetorial (`assets/favicon.svg`).
 
 ---
 
@@ -126,7 +126,7 @@ V.GRAPHIKS/
     ├── favicon.svg             # Emblema vetorial SVG da marca V.GRAPHIKS
     └── images/
         ├── cases/              # Imagens dos casos de estudo em destaque (.webp / .jpg)
-        └── archive/            # Imagens da galeria de arquivo e pré-visualizações de serviços (.png)
+        └── archive/            # Imagens da galeria de arquivo e pré-visualizações de serviços (.webp)
 ```
 
 ---
