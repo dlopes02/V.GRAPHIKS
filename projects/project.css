@@ -549,6 +549,19 @@ img {
     }
 }
 
+@media (max-width: 600px) {
+    .case-showcase-typo .st-word {
+        font-size: clamp(1.7rem, 9.4vw, 3.2rem);
+    }
+}
+
+/* Nomes longos (ex.: "Mussuluanda") cabem numa linha sem partir a palavra */
+@media (max-width: 480px) {
+    .case-title {
+        font-size: clamp(1.6rem, 8.2vw, 2.15rem);
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
